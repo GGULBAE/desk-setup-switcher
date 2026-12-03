@@ -163,25 +163,25 @@ test("renders the complete public-beta landing page without setting cookies", as
   } else {
     assert.doesNotMatch(html, /<meta name="robots" content="noindex/i);
   }
-  assert.match(html, /Save the settings you use at each desk\./);
-  assert.match(html, /Capture/);
-  assert.match(html, /Edit/);
-  assert.match(html, /Review &amp; Apply/);
+  assert.match(html, /Mac settings for every desk\./);
+  assert.match(html, /Save current settings/);
+  assert.match(html, /Edit the profile/);
+  assert.match(html, /Review and apply/);
   assert.match(html, /No account/);
-  assert.match(html, /No cloud/);
-  assert.match(html, /No auto-switching/);
+  assert.match(html, /No account or cloud sync/);
+  assert.match(html, /Profiles never switch automatically/);
   if (expectedReleaseState === "holding") {
-    assert.match(html, /Open-source macOS public beta candidate/);
+    assert.match(html, /macOS beta candidate/);
     assert.match(html, /There is no supported public download today\./);
-    assert.match(html, /Planned v0\.1\.0 platform: Apple Silicon with a macOS 14 deployment target/);
-    assert.match(html, /Exact-candidate lifecycle testing on Sonoma remains a release gate/);
+    assert.match(html, /preparing v0\.1\.0 for Apple Silicon Macs/);
+    assert.match(html, /test installing, updating, and restoring existing profiles on macOS 14 Sonoma/);
     assert.match(html, /private vulnerability reporting must be enabled and tested before release/);
     assert.doesNotMatch(html, /releases\/tag\/v0\.1\.0/);
     assert.doesNotMatch(html, /v0\.1\.0 support: Apple Silicon on macOS 14 or later/);
     assert.doesNotMatch(html, /Download the unsigned DMG and checksum/);
   } else {
-    assert.match(html, /Open-source macOS public beta<\/p>/);
-    assert.doesNotMatch(html, /Open-source macOS public beta candidate/);
+    assert.match(html, /macOS public beta<\/p>/);
+    assert.doesNotMatch(html, /macOS beta candidate/);
     assert.match(html, /Download v0\.1\.0/);
     assert.match(html, /href="https:\/\/github\.com\/GGULBAE\/desk-setup-switcher\/releases\/tag\/v0\.1\.0"/);
     assert.match(html, /Download the unsigned public beta\./);
@@ -189,23 +189,22 @@ test("renders the complete public-beta landing page without setting cookies", as
     assert.match(html, /v0\.1\.0 support: Apple Silicon on macOS 14 or later/);
     assert.match(html, /private vulnerability reporting route in SECURITY\.md/);
     assert.doesNotMatch(html, /There is no supported public download today\./);
-    assert.doesNotMatch(html, /Exact-candidate lifecycle testing on Sonoma remains a release gate/);
+    assert.doesNotMatch(html, /test installing, updating, and restoring existing profiles on macOS 14 Sonoma/);
     assert.doesNotMatch(html, /private vulnerability reporting must be enabled and tested before release/);
     assert.match(html, /Download the unsigned DMG and checksum/);
   }
   assert.match(html, /Output device, volume, and mute/);
   assert.match(html, /Input device and volume/);
   assert.match(html, /Key repeat speed and repeat delay/);
-  assert.match(html, /Seven settings · no Display, Network, or automatic switching/);
+  assert.match(html, /Seven settings in this beta\. Display and network settings are outside its scope/);
   assert.match(html, /Keyboard brightness is legacy profile data only/);
-  assert.match(html, /Experimental · deterministic mock-only · no live mutation/);
-  assert.match(html, /Current-source group live-read/);
-  assert.match(html, /apply\/rollback mock-only/);
-  assert.match(html, /no live repeat mutation has been hardware verified\./i);
+  assert.match(html, /Experimental\. Reading, applying, and restoring checked in simulated tests/);
+  assert.match(html, /Sound settings were read on an Apple Silicon Mac/);
+  assert.match(html, /Apply and restore checked in simulated tests/);
   assert.match(html, /does not request Location, microphone, or Input Monitoring access/);
   assert.match(html, /Apply Available Settings/);
-  assert.match(html, /Stale plan rejected before mutation/);
-  assert.match(html, /Apply explicitly/);
+  assert.match(html, /you’ll see an updated review first/);
+  assert.match(html, /Only the settings you select for this apply can change/);
   assert.match(html, /hosting provider still processes requests and may retain aggregate operational metrics/);
   assert.doesNotMatch(html, /VoiceOver/i);
   for (const galleryImage of [
@@ -217,7 +216,9 @@ test("renders the complete public-beta landing page without setting cookies", as
   }
   assert.doesNotMatch(html, /\/screenshots\/|\/gallery\/0[1-4]-|<video\b/i);
   assert.match(html, /\/beta-og\.png/);
-  assert.match(html, /Edit your profile and review what changes/);
+  assert.match(html, /<link rel="icon" href="[^"]*\/brand-mark\.svg" type="image\/svg\+xml"/);
+  assert.match(html, /A look at the app/);
+  assert.match(html, /<ol class="flow-grid" role="list">/);
   assert.match(html, /Example profiles · v0\.1\.0 candidate/);
   assert.match(html, /href="https:\/\/github\.com\/sponsors\/GGULBAE"/);
   assert.match(html, /Desk Setup Switcher is free/);
@@ -331,13 +332,13 @@ test("keeps the site account-free, local-content-only, and free of starter capab
     /\bfetch\s*\(|XMLHttpRequest|sendBeacon|document\.cookie|localStorage|sessionStorage|gtag\s*\(|mixpanel|segment\.io/i,
   );
   assert.doesNotMatch(browserSource, /<script[^>]+src=["']https?:\/\//i);
-  assert.match(landing, /책상마다 쓰는 Mac 설정을 프로필로/);
-  assert.match(landing, /일곱 가지 설정 종류/);
-  assert.match(landing, /디스플레이·네트워크·자동 전환 없음/);
+  assert.match(landing, /책상마다 쓰는 Mac 설정/);
+  assert.match(landing, /저장할 수 있는 설정은 일곱 가지/);
+  assert.match(landing, /디스플레이와 네트워크는 지원 범위 밖.*프로필은 직접 적용해요/);
   assert.match(landing, /키 반복 속도와 반복 지연 시간/);
-  assert.match(landing, /입력 모니터링 권한을 요청하지 않습니다/);
+  assert.match(landing, /입력 모니터링 권한을 요청하지 않아요/);
   assert.match(landing, /키보드 밝기는 이전 프로필 호환 데이터로만 보존/);
-  assert.match(landing, /프로필을 편집하고 바뀔 항목 확인하기/);
+  assert.match(landing, /앱 화면 미리보기/);
   assert.match(landing, /예시 프로필 · v0\.1\.0 후보/);
   assert.match(landing, /Desk Setup Switcher는 무료입니다/);
   assert.match(landing, /homeLabel: "Desk Setup Switcher 홈"/);
@@ -419,6 +420,7 @@ test("retains the sanitized media inventory and bilingual caption files", async 
     "public/gallery/beta-menu-bar.png",
     "public/gallery/beta-profile-editor.png",
     "public/beta-og.png",
+    "public/brand-mark.svg",
     "public/og.png",
     "public/demo/desk-setup-switcher.mp4",
     "public/demo/captions.en.vtt",
@@ -654,9 +656,9 @@ test("release holding and published copy stays bilingual", () => {
   const koreanHolding = releasePresentation("ko", false);
   const koreanPublished = releasePresentation("ko", true);
 
-  assert.equal(englishHolding.eyebrow, "Open-source macOS public beta candidate");
-  assert.equal(englishPublished.eyebrow, "Open-source macOS public beta");
-  assert.equal(englishHolding.actionLabel, "Public beta in preparation · no supported download yet");
+  assert.equal(englishHolding.eyebrow, "macOS beta candidate");
+  assert.equal(englishPublished.eyebrow, "macOS public beta");
+  assert.equal(englishHolding.actionLabel, "Public beta in preparation");
   assert.equal(englishPublished.actionLabel, "Download v0.1.0");
   assert.equal(englishHolding.installTitle, "Public beta in preparation.");
   assert.equal(englishPublished.installTitle, "Download the unsigned public beta.");
@@ -664,15 +666,15 @@ test("release holding and published copy stays bilingual", () => {
   assert.match(englishPublished.installBody, /canonical GitHub Release/);
   assert.match(englishPublished.installBody, /not Developer ID signed or notarized/);
   assert.match(englishPublished.installBody, /Open Anyway/);
-  assert.match(englishHolding.supportNote, /lifecycle testing on Sonoma remains a release gate/);
+  assert.match(englishHolding.supportNote, /installing, updating, and restoring existing profiles on macOS 14 Sonoma/);
   assert.match(englishPublished.supportNote, /v0\.1\.0 support: Apple Silicon on macOS 14 or later/);
   assert.doesNotMatch(englishPublished.supportNote, /planned|remains a release gate/i);
   assert.match(englishHolding.contributeBody, /private vulnerability reporting must be enabled and tested before release/);
   assert.match(englishPublished.contributeBody, /private vulnerability reporting route in SECURITY\.md/);
   assert.doesNotMatch(englishPublished.contributeBody, /must be enabled|before release/i);
-  assert.equal(koreanHolding.eyebrow, "오픈소스 macOS 공개 베타 후보");
-  assert.equal(koreanPublished.eyebrow, "오픈소스 macOS 공개 베타");
-  assert.equal(koreanHolding.actionLabel, "공개 베타 준비 중 · 아직 지원되는 다운로드 없음");
+  assert.equal(koreanHolding.eyebrow, "macOS 베타 후보");
+  assert.equal(koreanPublished.eyebrow, "macOS 공개 베타");
+  assert.equal(koreanHolding.actionLabel, "공개 베타 준비 중");
   assert.equal(koreanPublished.actionLabel, "v0.1.0 다운로드");
   assert.equal(koreanHolding.installTitle, "공개 베타를 준비하고 있습니다.");
   assert.equal(koreanPublished.installTitle, "미서명 공개 베타를 다운로드하세요.");
@@ -680,7 +682,7 @@ test("release holding and published copy stays bilingual", () => {
   assert.match(koreanPublished.installBody, /공식 GitHub 릴리스에서만 제공합니다\./);
   assert.match(koreanPublished.installBody, /Developer ID 미서명·미공증/);
   assert.match(koreanPublished.installBody, /그래도 열기/);
-  assert.match(koreanHolding.supportNote, /수명주기 검증을 통과해야 출시/);
+  assert.match(koreanHolding.supportNote, /macOS 14 Sonoma에서 출시 후보로 설치, 업데이트, 기존 프로필 복구를 검증/);
   assert.match(koreanPublished.supportNote, /v0\.1\.0 지원 환경: Apple Silicon 기반 macOS 14 이상/);
   assert.doesNotMatch(koreanPublished.supportNote, /예정 환경|통과해야 출시/);
   assert.match(koreanHolding.contributeBody, /비공개 취약점 신고 기능은 출시 전에 활성화하고 검증/);

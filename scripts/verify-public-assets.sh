@@ -23,6 +23,7 @@ done
 
 expected_assets=(
     "app-icon.svg"
+    "brand-mark.svg"
     "demo/captions.en.vtt"
     "demo/captions.ko.vtt"
     "demo/desk-setup-switcher.mp4"
@@ -306,11 +307,11 @@ require_current_copy() {
 }
 
 require_current_copy "README.md" "One profile, seven setting types"
-require_current_copy "site/app/landing-page.tsx" "Seven settings · no Display, Network, or automatic switching"
+require_current_copy "site/app/landing-page.tsx" "Seven settings in this beta. Display and network settings are outside its scope. Profiles never switch automatically."
 require_current_copy "site/app/landing-page.tsx" "Example profiles · v0.1.0 candidate"
 require_current_copy "site/app/landing-page.tsx" "예시 프로필 · v0.1.0 후보"
 require_current_copy "site/app/landing-page.tsx" "Keyboard brightness is legacy profile data only and is never captured or applied."
-require_current_copy "site/app/landing-page.tsx" "Capture does not request Location, microphone, or Input Monitoring access."
+require_current_copy "site/app/landing-page.tsx" "The app does not request Location, microphone, or Input Monitoring access."
 require_current_copy "docs/LAUNCH-COPY.md" "seven Sound and Keyboard setting kinds"
 require_current_copy "docs/guides/USER-GUIDE.md" "Keyboard** has exactly **Key repeat speed** and **Repeat delay"
 require_current_copy "docs/guides/USER-GUIDE.ko.md" "키보드**에는 **키 반복 속도**, **반복 지연 시간**만"

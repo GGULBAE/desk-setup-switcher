@@ -65,7 +65,7 @@ test("exports the approved indexable holding site under the repository base path
   );
 
   for (const assetPath of [
-    "/app-icon.svg",
+    "/brand-mark.svg",
     "/beta-og.png",
     "/gallery/beta-menu-bar.png",
     "/gallery/beta-profile-editor.png",
@@ -75,6 +75,7 @@ test("exports the approved indexable holding site under the repository base path
     await access(new URL(assetPath.slice(1), output));
   }
   assert.doesNotMatch(html, /\/gallery\/02-edit-display\.png|<video\b/);
+  assert.match(html, new RegExp(`<link rel="icon" href="${siteURL}brand-mark\\.svg" type="image/svg\\+xml"`));
   assert.match(html, /href="https:\/\/github\.com\/sponsors\/GGULBAE"/);
 
   assert.match(html, new RegExp(`${basePath}/_next/`));

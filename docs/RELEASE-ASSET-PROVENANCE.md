@@ -131,10 +131,15 @@ and in-process test doubles. They provide evidence of the layout and copy.
 | `gallery/beta-apply-review.png` | `LaunchGalleryEvidenceTests/rendersCurrentScopeReview`, `27-launch-review-en-light` | 1240 × 880 |
 
 The publication screenshots retain the original pixel data and only the
-critical PNG chunks. The `1280×640` card at `beta-og.png` combines the app icon,
-the candidate menu bar screenshot, and the current scope in a CSS layout
-rendered by Chrome. The manifest records the SHA-256 digests. The earlier
-gallery, walkthrough, captions, and social card remain archived.
+critical PNG chunks. The `1280×640` card at `beta-og.png` combines the web
+brand mark, the candidate menu bar screenshot, and the current scope in a CSS
+layout rendered by Chrome. The manifest records the SHA-256 digests. The
+earlier gallery, walkthrough, captions, and social card remain archived.
+
+The website header, footer, browser tab, and share card use
+`brand-mark.svg`. Its two switch positions represent choosing between desk
+profiles. The mark uses the site's cobalt, periwinkle, and white palette.
+`app-icon.svg` continues to document the original macOS app artwork.
 
 ## Social-preview background
 

@@ -49,8 +49,8 @@ export const metadata: Metadata = {
       }
     : undefined,
   icons: {
-    icon: publicAssetURL("/app-icon.svg"),
-    shortcut: publicAssetURL("/app-icon.svg"),
+    icon: { url: publicAssetURL("/brand-mark.svg"), type: "image/svg+xml" },
+    shortcut: publicAssetURL("/brand-mark.svg"),
   },
   openGraph: {
     type: "website",
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: "light",
-  themeColor: "#f3f1eb",
+  themeColor: "#f5f5fa",
 };
 
 export default function RootLayout({
