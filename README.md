@@ -1,20 +1,17 @@
 <p align="center">
-  <img src="site/public/app-icon.svg" width="112" height="112" alt="Desk Setup Switcher app icon">
+  <img src="site/public/app-icon.svg" width="96" height="96" alt="Desk Setup Switcher app icon">
 </p>
 
 <h1 align="center">Desk Setup Switcher</h1>
 
-<p align="center"><strong>Bring your desk back, deliberately.</strong></p>
-
 <p align="center">
-  Move between desks without rebuilding your Mac setup.<br>
-  Save sound and keyboard settings as local profiles, preview every proposed change, and apply only when you are ready.
+  Save sound and keyboard settings for each desk.<br>
+  Review what will change, then apply from your Mac menu bar.
 </p>
 
 <p align="center">
-  <a href="https://github.com/GGULBAE/desk-setup-switcher/actions/workflows/ci.yml"><img src="https://github.com/GGULBAE/desk-setup-switcher/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2f6feb" alt="MIT License"></a>
-  <img src="https://img.shields.io/badge/data-local%20only-1f883d" alt="Data stays local">
+  책상마다 쓰는 Mac 설정을 프로필로 저장하세요.<br>
+  메뉴 막대에서 바뀔 항목을 확인하고 적용할 수 있습니다.
 </p>
 
 <p align="center">
@@ -24,54 +21,22 @@
   <a href="docs/SUPPORT-MATRIX.md">Support matrix</a>
 </p>
 
-Desk Setup Switcher is a macOS menu-bar app for people who use the same Mac at different desks. Capture the setup that works at home, the office, or a studio, then return to it without hunting through System Settings each time.
-
 > [!IMPORTANT]
-> **The project site is public, but there is no supported public download yet.** The [GitHub Pages site](https://ggulbae.github.io/desk-setup-switcher/) is an informational holding page, not an app release. The first supported build is planned as a free, Developer ID-unsigned DMG on [GitHub Releases](https://github.com/GGULBAE/desk-setup-switcher/releases) after the [public-beta completion gates](docs/COMPLETION-CRITERIA.md) pass. Local builds and ordinary CI artifacts are unsupported.
+> **The free v0.1.0 public beta is in preparation. There is no supported public download yet.** The [v0.0.10 development preview](https://github.com/GGULBAE/desk-setup-switcher/releases/tag/v0.0.10) is available for development testing. The beta will be listed on [GitHub Releases](https://github.com/GGULBAE/desk-setup-switcher/releases) once the [release checks](docs/DISTRIBUTION.md) pass.
 
-## See the whole flow
+## Switch between home and work
+
+Save your speakers and preferred volume at home. In the office, use a headset microphone and a different key repeat speed. Give each setup its own profile, open it from the menu bar, and review the changes before applying.
 
 <table>
-  <tr>
-    <td width="50%"><img src="site/public/gallery/01-capture.png" alt="Step 1: capture the Display and Sound setup shown in this synthetic pre-Keyboard product snapshot without changing the Mac"></td>
-    <td width="50%"><img src="site/public/gallery/02-edit-display.png" alt="Step 2: edit the main display and resolution in a local profile"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="site/public/gallery/03-edit-sound.png" alt="Step 3: edit output and input devices, volume, and output mute"></td>
-    <td width="50%"><img src="site/public/gallery/04-review.png" alt="Step 4: review two planned sound changes before the separate Apply action"></td>
-  </tr>
+<tr>
+  <td width="25%" valign="top"><strong>Choose a profile</strong><br><img src="site/public/gallery/beta-menu-bar.png" alt="Menu bar showing the profile matching the current Mac and other available profiles"></td>
+  <td width="38%" valign="top"><strong>Edit settings</strong><br><img src="site/public/gallery/beta-profile-editor.png" alt="Profile editor with output device, volume, and a key repeat speed slider"></td>
+  <td width="37%" valign="top"><strong>Review changes</strong><br><img src="site/public/gallery/beta-apply-review.png" alt="Apply preview showing selected output volume and mute changes and their before and after values"></td>
+</tr>
 </table>
 
-<p align="center">
-  <a href="site/public/demo/desk-setup-switcher.mp4">Watch the 40-second silent product tour</a> ·
-  <a href="site/public/demo/captions.en.vtt">English captions</a> ·
-  <a href="site/public/demo/captions.ko.vtt">한국어 자막</a>
-</p>
-
-<p align="center"><sub>Historical exact-commit synthetic Display/Sound product data captured before the Keyboard surface was added and before Display was retired from the current profile workflow. No personal device identifiers, live Capture, Apply, or hardware changes.</sub></p>
-
-## One Mac, more than one desk
-
-Changing desks often means repeating the same small decisions: select the right speakers or microphone, reset their levels, and restore keyboard repeat preferences.
-
-Desk Setup Switcher keeps those choices together in a named profile, so every change begins with a clear plan instead of guesswork.
-
-## Why Desk Setup Switcher?
-
-| Product value | What you get |
-| --- | --- |
-| **Less setup repetition** | Keep the sound and keyboard choices for each desk together in one named profile. |
-| **Control before convenience** | See the exact plan, unavailable items, and risks before anything changes. Profiles never switch automatically. |
-| **A deliberately narrow scope** | Only the seven visible Sound and Keyboard settings can be captured or applied. |
-| **Privacy by architecture** | No account, cloud sync, app-owned server, telemetry, analytics, advertising, or automatic/background profile switching. |
-
-## Capture. Review. Get back to work.
-
-1. **Capture** reads the current Sound and Keyboard values into a local profile. It changes nothing.
-2. **Edit** gives the setup a useful name. Turn Sound Output, Sound Input, or Keyboard on/off, then select the individual settings to apply.
-3. **Review & Apply** shows proposed changes and omissions. Only a separate confirmation starts the change.
-
-The requested [v0.0.10 development preview](https://github.com/GGULBAE/desk-setup-switcher/releases/tag/v0.0.10) delivers the DMG and checksum separately from the planned supported v0.1.0 beta. See its notes for unsigned-installation and verification limits. The [delivery dependency preflight](docs/DEPENDENCY-REFRESH-2026-11-13.md) records the pinned security updates and verification.
+Screens show the v0.1.0 candidate with example profiles.
 
 ## One profile, seven setting types
 
@@ -79,40 +44,17 @@ The requested [v0.0.10 development preview](https://github.com/GGULBAE/desk-setu
 | --- | --- | --- |
 | Output device | Input device | Key repeat speed |
 | Output volume | Input volume | Repeat delay |
-| Output mute |  |  |
+| Output mute | | |
 
-That is the complete current product scope. Display settings, keyboard brightness, pointer speed, natural scrolling, standard-function-key behavior, Network settings and automatic switching are not current features. Older profile JSON can retain those values for compatibility, but Capture and Apply keep them dormant.
+The beta candidate can change only the items you select for the current apply. If a saved audio device is unavailable, choose a connected device for that apply or reconnect the saved one and review again. The latest verified apply in the current app session can be reviewed for undo.
 
-The [selective-settings UI audit](docs/UI-SELECTIVE-SETTINGS-AUDIT-2026-11-13.md) records the layout changes, screenshots, and mock/hardware verification boundary. Full non-live `make verify` and `git diff --check` pass for the 2026-11-13 working tree, including universal Debug/Release builds, static analysis, and local DMG verification; this does not establish hardware support.
+Profiles and backups stay on the Mac. Capture is read-only, and Apply requires explicit confirmation. Keyboard repeat controls are experimental. See the [privacy policy](docs/PRIVACY.md) and [support matrix](docs/SUPPORT-MATRIX.md).
 
-## Designed to earn trust
+## Help and support
 
-- Capture is read-only, and Apply always starts with a visible plan and explicit confirmation.
-- Only enabled settings are applied. Turning a section off keeps its saved values; turning it on selects its populated settings. Individual checkboxes let you keep, for example, the current device while changing only volume.
-- Save/load, import/export, and recapture preserve explicit exclusions. A first Capture includes readable values; no missing value is invented.
-- The app reads current state again immediately before execution. If the plan changed, it applies nothing and returns to review.
-- Hidden legacy Display and Keyboard values are normalized out before planning, including in Force mode.
-- Results distinguish applied, skipped, failed, rolled-back, rollback-failed, and unverified outcomes.
-- Selecting an audio input device does not record audio or require microphone access.
-
-Profiles, backups, and diagnostics stay on the Mac. Exports can contain device labels and stable identifiers, so review them before sharing. See the [privacy policy](docs/PRIVACY.md) for the complete boundary.
-
-## Current beta status
-
-- The bilingual project site is approved for public GitHub Pages hosting while its release state remains `holding`; it provides no app download or installation instructions.
-- The initial public-beta target is Apple Silicon on macOS 14 Sonoma. Exact release-candidate lifecycle evidence is still required before that becomes a supported public claim.
-- Current-source Sound Capture and device discovery have read-only hardware evidence. Keyboard Capture now reads the active HID repeat values; Apply and rollback update and confirm both the saved global preferences and active HID values. A read-only investigation found those layers could disagree in the installed 0.0.9 build, whose preference-only success check did not establish live effect. See the [keyboard runtime fix](docs/KEYBOARD-RUNTIME-APPLY-2026-11-14.md). Apply and rollback have deterministic mock evidence. On 2026-11-15 a user reported that keyboard repeat changes worked after installing the corrected local build; this manual user report does not establish hardware rollback or the supported macOS 14 lifecycle. The Keyboard editor uses macOS-aligned discrete **Slow → Fast** and **Long → Short** axes instead of raw preference numbers. Native key-repeat **Off** is a separate runtime threshold state and is not exposed until it can be captured, persisted, read back, and rolled back safely; the slowest enabled value is never mislabeled as Off. Key repeat speed and repeat delay use experimental undocumented preference keys. Display settings and keyboard brightness are legacy profile data only: their values are preserved for format compatibility but are never captured, edited, or applied.
-- The corrected local universal build was reinstalled and launched on 2026-11-14 with both profile files and app-owned preferences byte-identical. See the [installation record](docs/KEYBOARD-RUNTIME-APPLY-2026-11-14.md#user-requested-local-reinstall--2026-11-14). This establishes installation/startup preservation; keyboard Apply and hardware rollback remain unverified.
-- A user-authorized 2026-09-15 local Apple Silicon build of the current Keyboard source was reinstalled and launched with both profile files unchanged. This is startup evidence for an `arm64` development bundle, not universal-package, supported-release, or Keyboard hardware evidence; see the [reinstall record](docs/KEYBOARD-REINSTALL-2026-09-15.md).
-- The app release remains on hold until the documented lifecycle, external-beta, and release-publication gates pass.
-
-For the evidence behind each statement, see the [support matrix](docs/SUPPORT-MATRIX.md) and [completion ledger](docs/COMPLETION-CRITERIA.md).
-
-## Follow the public beta
-
-- Visit the [project site](https://ggulbae.github.io/desk-setup-switcher/), follow the [repository](https://github.com/GGULBAE/desk-setup-switcher), and check [GitHub Releases](https://github.com/GGULBAE/desk-setup-switcher/releases) for launch updates.
-- Read the [distribution guide](docs/DISTRIBUTION.md) before installing an unsigned beta.
-- Use [GitHub Issues](https://github.com/GGULBAE/desk-setup-switcher/issues) for non-sensitive feedback and [SECURITY.md](SECURITY.md) for security reports.
+- [User guide](docs/guides/USER-GUIDE.md) · [한국어 가이드](docs/guides/USER-GUIDE.ko.md)
+- [Get help or report a bug](SUPPORT.md) · [Report a security issue privately](SECURITY.md)
+- [Support development on GitHub Sponsors](https://github.com/sponsors/GGULBAE)
 
 ## Build from source
 

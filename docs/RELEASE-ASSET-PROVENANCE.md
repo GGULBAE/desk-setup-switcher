@@ -113,10 +113,28 @@ screenshots, cards, and video.
 | `demo/captions.ko.vtt` | Six Korean cues on the same exact timeline | `1341844ccb0a453b876320777cc9d864b00bac61b4d8d71b4fd77f84c62fcce3` |
 | `og.png` | `1280×640` social card using the exact current Capture frame and generated abstract background | `2e3363394a8e658f8016fd06aa5c5ac268123f0934b00b2ede08135aa0063375` |
 
-`site/public/assets.sha256` is the authoritative 13-file public manifest. Every
+`site/public/assets.sha256` is the authoritative public manifest. Every
 public PNG is opaque, has no embedded ICC profile, and contains only critical
 PNG chunks. The MP4 retains ordinary container/codec fields and is not described
 as metadata-free.
+
+## v0.1.0 candidate screenshots
+
+README and GitHub Pages use native offscreen SwiftUI renders from candidate
+commit `604cacc67d55221dbff4fd83dc6764e45f3cb195`. The renders use example data
+and in-process test doubles. They provide evidence of the layout and copy.
+
+| Public image | Test and fixture | Dimensions |
+| --- | --- | --- |
+| `gallery/beta-menu-bar.png` | `TrayOffscreenEvidenceTests/rendersSyntheticMatrix`, `03d-three-compact-en-light` | 736 × 1100 |
+| `gallery/beta-profile-editor.png` | `TrayOffscreenEvidenceTests/rendersStandaloneProfiles`, `44-direct-profile-en-dark` | 1560 × 1120 |
+| `gallery/beta-apply-review.png` | `LaunchGalleryEvidenceTests/rendersCurrentScopeReview`, `27-launch-review-en-light` | 1240 × 880 |
+
+The publication screenshots retain the original pixel data and only the
+critical PNG chunks. The `1280×640` card at `beta-og.png` combines the app icon,
+the candidate menu bar screenshot, and the current scope in a CSS layout
+rendered by Chrome. The manifest records the SHA-256 digests. The earlier
+gallery, walkthrough, captions, and social card remain archived.
 
 ## Social-preview background
 

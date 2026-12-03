@@ -21,12 +21,11 @@ const content = {
       ["Privacy", "privacy"],
       ["FAQ", "faq"],
     ],
-    title: "Bring your desk back, deliberately.",
-    summary:
-      "Save available values from seven Sound and Keyboard setting kinds as a local profile. Review the exact plan before you apply anything.",
+    title: "Save the settings you use at each desk.",
+    summary: "Keep sound and keyboard settings in local profiles. Review what will change, then apply from your Mac menu bar.",
     badges: ["Local only", "No account", "No cloud", "No auto-switching"],
     github: "View source on GitHub",
-    heroAlt: "Synthetic empty tray with the Capture Current Settings action",
+    heroAlt: "Example menu bar showing the profile matching the current Mac and other saved profiles",
     scopeLabel: "Current profile scope",
     scopeTitle: "Sound + Keyboard",
     scopeItems: [
@@ -35,11 +34,10 @@ const content = {
       "Key repeat speed and repeat delay",
     ],
     scopeNote: "Seven settings · no Display, Network, or automatic switching",
-    proof: "Current scope · historical synthetic UI image · no personal identifiers",
+    proof: "Example profiles · v0.1.0 candidate",
     flowEyebrow: "One decision at a time",
-    flowTitle: "Capture → Edit → Review & Apply",
-    flowSummary:
-      "Nothing switches automatically. Each step has one clear purpose, and Apply remains a separate confirmation.",
+    flowTitle: "Switch between home and work",
+    flowSummary: "Use speakers at home and a headset microphone at work. Save a profile for each desk with its own volume and key repeat settings.",
     steps: [
       {
         number: "01",
@@ -57,52 +55,26 @@ const content = {
         body: "Inspect planned changes, omissions, and risk. The Mac changes only after the separate Apply Profile or Apply Available Settings confirmation.",
       },
     ],
-    galleryEyebrow: "Pre-Keyboard interface snapshot",
-    galleryTitle: "Four screens. One deliberate flow.",
-    gallerySummary:
-      "These exact-source synthetic screens predate the Keyboard step and Display retirement. They truthfully preserve the earlier Display and Sound workflow without representing the current profile scope or claiming a hardware change.",
-    galleryProof: "Synthetic data · No Apply performed · No automatic switching",
+    galleryTitle: "Edit your profile and review what changes",
+    gallerySummary: "Set the values you want to keep, then check the items you want to apply this time.",
+    galleryProof: "Example profiles · v0.1.0 candidate",
     galleryItems: [
       {
-        number: "01",
-        title: "Capture",
-        body: "Read the Mac’s available Display and Sound values into a local profile. Capture itself changes nothing.",
-        image: "/gallery/01-capture.png",
-        alt: "Synthetic Desk Setup Switcher tray showing the Capture Current Settings action",
+        title: "Edit a profile",
+        body: "Choose the settings to keep for this desk.",
+        image: "/gallery/beta-profile-editor.png",
+        alt: "Profile editor showing output device, volume, and key repeat speed",
+        width: 1560,
+        height: 1120,
       },
       {
-        number: "02",
-        title: "Edit Display",
-        body: "Choose the saved main display and resolution from values available to the profile.",
-        image: "/gallery/02-edit-display.png",
-        alt: "Synthetic profile editor showing main display and resolution controls",
+        title: "Review before applying",
+        body: "Compare current and target values and choose what to change. If a saved audio device is missing, choose a connected device for this apply.",
+        image: "/gallery/beta-apply-review.png",
+        alt: "Apply preview with checkboxes and before-and-after output values",
+        width: 1240,
+        height: 880,
       },
-      {
-        number: "03",
-        title: "Edit Sound",
-        body: "Review output device, volume, and mute alongside input device and volume.",
-        image: "/gallery/03-edit-sound.png",
-        alt: "Synthetic profile editor showing output and input sound controls",
-      },
-      {
-        number: "04",
-        title: "Review",
-        body: "Inspect every planned change and omission before a separate Apply decision.",
-        image: "/gallery/04-review.png",
-        alt: "Synthetic Apply Preview listing planned changes before the separate Apply action",
-      },
-    ],
-    demoTitle: "Watch the workflow",
-    demoSummary:
-      "This historical pre-Keyboard, pre-Display-retirement silent walkthrough moves through Capture, Display editing, Sound editing, and Review. It never represents the current scope or simulates pressing Apply.",
-    demoLabel: "Desk Setup Switcher Capture, Display, Sound, and Review walkthrough",
-    demoFallback: "Download the MP4 walkthrough",
-    transcriptTitle: "Transcript summary",
-    transcriptItems: [
-      "Capture reads available Display and Sound values into a local profile without changing the Mac.",
-      "Edit Display sets the saved main display and resolution.",
-      "Edit Sound sets available output and input values.",
-      "Review lists planned changes and omissions; only a separate explicit Apply can begin a system change.",
     ],
     supportEyebrow: "Honest support boundary",
     supportTitle: "Two areas. Evidence shown plainly.",
@@ -148,13 +120,15 @@ const content = {
     faqEyebrow: "FAQ",
     faqTitle: "Know the boundary before you install.",
     faqs: [
+      ["Is the app free?", "Yes. Desk Setup Switcher is free. You can support development through GitHub Sponsors."],
       ["Does it switch profiles automatically?", "No. Capture reads, Edit changes a draft, Review explains, and only Apply can start a system change."],
       ["Which settings can a profile save?", "Output device, output volume, output mute, input device, input volume, key repeat speed, and repeat delay. Display, keyboard brightness, pointer, scrolling, function-key, and Network settings are not current features."],
       ["Why is keyboard brightness missing?", "Keyboard brightness is preserved only as dormant legacy profile data. The app never captures, edits, or applies it."],
       ["Why are Display settings missing?", "Display values can remain in older profile JSON for compatibility, but the app never captures, edits, or applies them."],
       ["Is Intel supported?", "Not in the initial beta. The build contains an x86_64 slice, but physical Intel install and runtime verification are still missing."],
     ],
-    contributeTitle: "Small product. Public evidence.",
+    contributeTitle: "Help and support",
+    sponsor: "Support development on GitHub Sponsors",
     contribute: "Contributing guide",
     security: "Security reporting",
     userGuide: "User guide",
@@ -178,12 +152,11 @@ const content = {
       ["개인정보", "privacy"],
       ["자주 묻는 질문", "faq"],
     ],
-    title: "책상 설정을 바꾸기 전에, 먼저 확인하세요.",
-    summary:
-      "사운드·키보드의 일곱 가지 설정 종류에서 사용할 수 있는 값을 로컬 프로필로 저장하고, 실제 적용 전에 정확한 변경 계획을 확인하세요.",
+    title: "책상마다 쓰는 Mac 설정을 프로필로.",
+    summary: "사운드와 키보드 설정을 로컬 프로필에 저장하세요. 메뉴 막대에서 바뀔 항목을 확인하고 적용할 수 있습니다.",
     badges: ["로컬 전용", "계정 없음", "클라우드 없음", "자동 전환 없음"],
     github: "GitHub에서 소스 보기",
-    heroAlt: "현재 설정 캡처 버튼이 있는 합성 빈 트레이 화면",
+    heroAlt: "현재 Mac과 일치하는 프로필과 다른 저장 프로필을 보여 주는 예시 메뉴 막대",
     scopeLabel: "현재 프로필 범위",
     scopeTitle: "사운드 + 키보드",
     scopeItems: [
@@ -192,11 +165,10 @@ const content = {
       "키 반복 속도와 반복 지연 시간",
     ],
     scopeNote: "일곱 가지 설정 종류 · 디스플레이·네트워크·자동 전환 없음",
-    proof: "현재 범위 · 과거 합성 UI 이미지 · 개인 식별자 없음",
+    proof: "예시 프로필 · v0.1.0 후보",
     flowEyebrow: "한 번에 하나의 결정",
-    flowTitle: "캡처 → 편집 → 검토 후 적용",
-    flowSummary:
-      "어떤 프로필도 자동으로 전환되지 않습니다. 단계마다 목적은 하나이며, 실제 적용은 별도의 확인입니다.",
+    flowTitle: "집과 회사에서 같은 Mac을 쓸 때",
+    flowSummary: "집에서는 스피커를, 회사에서는 헤드셋 마이크를 써 보세요. 책상마다 음량과 키 반복 설정을 따로 저장할 수 있습니다.",
     steps: [
       {
         number: "01",
@@ -214,52 +186,26 @@ const content = {
         body: "변경 계획, 제외 항목, 위험을 먼저 확인합니다. 별도의 프로필 적용 또는 사용 가능한 설정 적용을 눌러야 Mac이 바뀝니다.",
       },
     ],
-    galleryEyebrow: "키보드 추가 전 인터페이스 기록",
-    galleryTitle: "네 화면으로 보는 명확한 흐름.",
-    gallerySummary:
-      "키보드 단계가 추가되고 디스플레이가 현재 범위에서 제외되기 전 정확한 소스에서 만든 합성 화면입니다. 현재 프로필 범위를 나타내거나 실제 하드웨어 변경을 주장하지 않고 당시의 디스플레이·사운드 흐름을 기록합니다.",
-    galleryProof: "합성 데이터 · Apply 실행 없음 · 자동 전환 없음",
+    galleryTitle: "프로필을 편집하고 바뀔 항목 확인하기",
+    gallerySummary: "원하는 값을 저장하고, 적용 화면에서 이번에 바꿀 항목만 고를 수 있습니다.",
+    galleryProof: "예시 프로필 · v0.1.0 후보",
     galleryItems: [
       {
-        number: "01",
-        title: "캡처",
-        body: "Mac에서 사용할 수 있는 디스플레이와 사운드 값을 로컬 프로필로 읽습니다. 캡처 자체는 아무 설정도 바꾸지 않습니다.",
-        image: "/gallery/01-capture.png",
-        alt: "현재 설정 캡처 동작을 보여주는 Desk Setup Switcher 합성 트레이 화면",
+        title: "프로필 편집",
+        body: "이 책상에서 사용할 설정과 값을 골라 저장합니다.",
+        image: "/gallery/beta-profile-editor.png",
+        alt: "출력 기기, 음량, 키 반복 속도가 표시된 프로필 편집 화면",
+        width: 1560,
+        height: 1120,
       },
       {
-        number: "02",
-        title: "디스플레이 편집",
-        body: "프로필에서 사용할 수 있는 값 중 저장할 주 디스플레이와 해상도를 정합니다.",
-        image: "/gallery/02-edit-display.png",
-        alt: "주 디스플레이와 해상도 조절 항목을 보여주는 합성 프로필 편집 화면",
+        title: "적용 전 검토",
+        body: "현재 값과 목표 값을 비교해 이번에 바꿀 항목을 고릅니다. 저장한 오디오 기기가 연결되어 있지 않으면 이번 적용에 쓸 기기를 고를 수 있습니다.",
+        image: "/gallery/beta-apply-review.png",
+        alt: "체크박스와 변경 전후 출력 값이 표시된 적용 검토 화면",
+        width: 1240,
+        height: 880,
       },
-      {
-        number: "03",
-        title: "사운드 편집",
-        body: "출력 기기·음량·소리 끔과 입력 기기·음량을 한곳에서 확인합니다.",
-        image: "/gallery/03-edit-sound.png",
-        alt: "출력과 입력 사운드 조절 항목을 보여주는 합성 프로필 편집 화면",
-      },
-      {
-        number: "04",
-        title: "검토",
-        body: "별도의 적용 결정을 내리기 전에 모든 예정 변경과 제외 항목을 확인합니다.",
-        image: "/gallery/04-review.png",
-        alt: "별도의 적용 동작 전에 예정된 변경을 나열하는 합성 설정 미리보기 화면",
-      },
-    ],
-    demoTitle: "전체 흐름 보기",
-    demoSummary:
-      "키보드 단계 추가와 디스플레이 범위 제외 전 제작한 이 과거 무음 영상은 캡처, 디스플레이 편집, 사운드 편집, 검토로 이어집니다. 현재 범위를 나타내거나 Apply를 누른 것처럼 연출하지 않습니다.",
-    demoLabel: "Desk Setup Switcher 캡처, 디스플레이, 사운드, 검토 흐름 영상",
-    demoFallback: "MP4 흐름 영상 내려받기",
-    transcriptTitle: "영상 내용 요약",
-    transcriptItems: [
-      "캡처는 Mac을 바꾸지 않고 사용할 수 있는 디스플레이와 사운드 값을 로컬 프로필로 읽습니다.",
-      "디스플레이 편집에서 저장할 주 디스플레이와 해상도를 정합니다.",
-      "사운드 편집에서 사용할 수 있는 출력과 입력 값을 정합니다.",
-      "검토에서 예정 변경과 제외 항목을 확인하며, 별도의 명시적인 Apply에서만 시스템 변경을 시작할 수 있습니다.",
     ],
     supportEyebrow: "정직한 지원 경계",
     supportTitle: "두 가지 영역, 검증 수준까지 그대로.",
@@ -305,13 +251,15 @@ const content = {
     faqEyebrow: "자주 묻는 질문",
     faqTitle: "설치 전에 경계를 확인하세요.",
     faqs: [
+      ["앱은 무료인가요?", "네. Desk Setup Switcher는 무료입니다. GitHub Sponsors에서 자율적으로 개발을 후원할 수 있습니다."],
       ["프로필이 자동으로 전환되나요?", "아니요. Capture는 읽고, Edit은 초안을 바꾸고, Review는 설명합니다. 시스템 변경은 Apply에서만 시작할 수 있습니다."],
       ["프로필에 어떤 설정을 저장하나요?", "출력 기기, 출력 음량, 출력 소리 끔, 입력 기기, 입력 음량, 키 반복 속도, 반복 지연 시간입니다. 디스플레이·키보드 밝기·포인터·스크롤·기능 키·네트워크 설정은 현재 기능이 아닙니다."],
       ["키보드 밝기가 보이지 않는 이유는 무엇인가요?", "키보드 밝기는 이전 프로필 호환 데이터로만 비활성 보존합니다. 앱은 이를 캡처·편집·적용하지 않습니다."],
       ["디스플레이 설정이 보이지 않는 이유는 무엇인가요?", "이전 프로필 JSON의 디스플레이 값은 호환성을 위해 남을 수 있지만 앱은 이를 캡처·편집·적용하지 않습니다."],
       ["Intel Mac도 지원하나요?", "초기 베타에서는 지원하지 않습니다. x86_64 빌드는 포함하지만 실제 Intel 설치·실행 검증이 없습니다."],
     ],
-    contributeTitle: "작은 제품, 공개된 검증.",
+    contributeTitle: "도움말과 후원",
+    sponsor: "GitHub Sponsors로 개발 후원하기",
     contribute: "기여 가이드",
     security: "보안 신고",
     userGuide: "사용 가이드",
@@ -358,6 +306,7 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
             <button
               key={key}
               type="button"
+              lang={key}
               aria-pressed={language === key}
               onClick={() => setLanguage(key)}
             >
@@ -395,15 +344,16 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
           </div>
           <div className="product-stage" aria-label={language === "en" ? "Current product scope" : "현재 제품 범위"}>
             <div className="stage-glow" />
-            <figure className="stage-window current-capture">
+            <figure className="current-capture">
               <Image
-                src={publicAssetPath("/screenshots/capture.png")}
+                src={publicAssetPath("/gallery/beta-menu-bar.png")}
                 alt={text.heroAlt}
-                width={368}
-                height={260}
+                width={736}
+                height={1100}
                 priority
                 unoptimized
               />
+              <figcaption className="proof-note">{text.proof}</figcaption>
             </figure>
             <article className="scope-card">
               <p className="scope-label">{text.scopeLabel}</p>
@@ -415,7 +365,6 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
               </ul>
               <p className="scope-note">{text.scopeNote}</p>
             </article>
-            <p className="proof-note">{text.proof}</p>
           </div>
         </section>
 
@@ -440,7 +389,6 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
           <div className="section-wrap">
             <div className="gallery-heading">
               <div className="section-heading">
-                <p className="eyebrow">{text.galleryEyebrow}</p>
                 <h2 id="gallery-title">{text.galleryTitle}</h2>
                 <p>{text.gallerySummary}</p>
               </div>
@@ -449,71 +397,22 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
 
             <div className="gallery-grid">
               {text.galleryItems.map((item) => (
-                <figure className="gallery-card" key={item.number}>
+                <figure className="gallery-card" key={item.image}>
                   <div className="gallery-frame">
                     <Image
                       src={publicAssetPath(item.image)}
                       alt={item.alt}
-                      width={1270}
-                      height={760}
+                      width={item.width}
+                      height={item.height}
                       unoptimized
                     />
                   </div>
                   <figcaption>
-                    <span className="gallery-number" aria-hidden="true">
-                      {item.number}
-                    </span>
-                    <div>
-                      <h3>{item.title}</h3>
-                      <p>{item.body}</p>
-                    </div>
+                    <h3>{item.title}</h3>
+                    <p>{item.body}</p>
                   </figcaption>
                 </figure>
               ))}
-            </div>
-
-            <div className="demo-panel">
-              <div className="demo-media">
-                <video
-                  key={language}
-                  controls
-                  preload="metadata"
-                  playsInline
-                  poster={publicAssetPath("/gallery/04-review.png")}
-                  aria-label={text.demoLabel}
-                  aria-describedby="demo-description"
-                >
-                  <source src={publicAssetPath("/demo/desk-setup-switcher.mp4")} type="video/mp4" />
-                  <track
-                    kind="captions"
-                    src={publicAssetPath("/demo/captions.en.vtt")}
-                    srcLang="en"
-                    label="English"
-                    default={language === "en"}
-                  />
-                  <track
-                    kind="captions"
-                    src={publicAssetPath("/demo/captions.ko.vtt")}
-                    srcLang="ko"
-                    label="한국어"
-                    default={language === "ko"}
-                  />
-                  <a href={publicAssetPath("/demo/desk-setup-switcher.mp4")}>{text.demoFallback}</a>
-                </video>
-              </div>
-              <div className="demo-copy">
-                <p className="eyebrow">Demo</p>
-                <h3>{text.demoTitle}</h3>
-                <p id="demo-description">{text.demoSummary}</p>
-                <div className="demo-transcript" aria-labelledby="transcript-title">
-                  <h4 id="transcript-title">{text.transcriptTitle}</h4>
-                  <ol>
-                    {text.transcriptItems.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ol>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -623,6 +522,7 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
               <a href={`${repositoryURL}/blob/master/docs/SUPPORT-MATRIX.md`}>{text.supportMatrix}</a>
               <a href={`${repositoryURL}/blob/master/SUPPORT.md`}>{text.supportHelp}</a>
               <a href={`${repositoryURL}/blob/master/docs/PRIVACY.md`}>{text.privacyPolicy}</a>
+              <a href="https://github.com/sponsors/GGULBAE">{text.sponsor}</a>
             </div>
           </div>
         </section>

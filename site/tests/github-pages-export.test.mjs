@@ -66,19 +66,16 @@ test("exports the approved indexable holding site under the repository base path
 
   for (const assetPath of [
     "/app-icon.svg",
-    "/og.png",
-    "/screenshots/capture.png",
-    "/gallery/01-capture.png",
-    "/gallery/02-edit-display.png",
-    "/gallery/03-edit-sound.png",
-    "/gallery/04-review.png",
-    "/demo/desk-setup-switcher.mp4",
-    "/demo/captions.en.vtt",
-    "/demo/captions.ko.vtt",
+    "/beta-og.png",
+    "/gallery/beta-menu-bar.png",
+    "/gallery/beta-profile-editor.png",
+    "/gallery/beta-apply-review.png",
   ]) {
     assert.match(html, new RegExp(`${basePath}${assetPath.replaceAll("/", "\\/")}`));
     await access(new URL(assetPath.slice(1), output));
   }
+  assert.doesNotMatch(html, /\/gallery\/02-edit-display\.png|<video\b/);
+  assert.match(html, /href="https:\/\/github\.com\/sponsors\/GGULBAE"/);
 
   assert.match(html, new RegExp(`${basePath}/_next/`));
   await access(new URL(".nojekyll", output));

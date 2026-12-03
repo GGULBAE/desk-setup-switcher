@@ -1,6 +1,6 @@
 # GitHub Pages publication
 
-Last updated: 2026-09-13
+Last updated: 2026-12-03
 
 The maintainer has approved publishing the bilingual project landing page at
 <https://ggulbae.github.io/desk-setup-switcher/>. This approval covers the
@@ -67,7 +67,7 @@ Before treating a run as published:
   source commit recorded by the generated branch commit;
 - the artifact contains a top-level `index.html` and no symbolic links;
 - the deployed URL, canonical metadata, Open Graph URL, navigation, images,
-  video, captions, English/Korean copy, and repository/support links work from
+  English/Korean copy, and repository, support, and Sponsors links work from
   a clean browser session; and
 - the page still exposes no supported download or install instructions.
 
@@ -77,7 +77,7 @@ are reviewed. Publishing future download copy requires a separate authorization
 that deliberately changes both the release record and the static builder's
 holding-only guard; a release-record edit by itself cannot make that copy live.
 
-## Current publication evidence — 2026-09-13 KST
+## Initial publication evidence — 2026-09-13 KST
 
 - Source commit `fed2b051ea2951c8a15cc24864379e8ab96dc2f3` passed both
   jobs in [CI run

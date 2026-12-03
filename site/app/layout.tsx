@@ -13,6 +13,8 @@ const canonicalURL = new URL(`${siteBasePath}/`, metadataBase).toString();
 const publicAssetURL = (path: string) =>
   new URL(`${siteBasePath}${path}`, metadataBase).toString();
 const isPrivatePreview = process.env.NEXT_PUBLIC_SITE_AUDIENCE === "private";
+const socialTitle = "Desk Setup Switcher — Sound and keyboard profiles for macOS";
+const socialDescription = "Save the settings you use at each desk, then review and apply them from your Mac menu bar.";
 
 export const metadata: Metadata = {
   metadataBase,
@@ -55,25 +57,23 @@ export const metadata: Metadata = {
     url: canonicalURL,
     locale: "en_US",
     alternateLocale: "ko_KR",
-    title: "Desk Setup Switcher — Bring your desk back, deliberately.",
-    description:
-      "Capture → Edit → Review & Apply. Local-only macOS profiles with explicit change and rollback boundaries.",
+    title: socialTitle,
+    description: socialDescription,
     siteName: "Desk Setup Switcher",
     images: [
       {
-        url: publicAssetURL("/og.png"),
+        url: publicAssetURL("/beta-og.png"),
         width: 1280,
         height: 640,
-        alt: "Desk Setup Switcher icon and synthetic Capture screen beside the tagline Bring your desk back, deliberately.",
+        alt: "Desk Setup Switcher menu bar with example profiles for sound and keyboard settings.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Desk Setup Switcher — Bring your desk back, deliberately.",
-    description:
-      "Capture → Edit → Review & Apply. Local-only macOS profiles with explicit change and rollback boundaries.",
-    images: [publicAssetURL("/og.png")],
+    title: socialTitle,
+    description: socialDescription,
+    images: [publicAssetURL("/beta-og.png")],
   },
 };
 

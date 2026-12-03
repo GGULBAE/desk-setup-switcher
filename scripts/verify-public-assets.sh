@@ -26,10 +26,14 @@ expected_assets=(
     "demo/captions.en.vtt"
     "demo/captions.ko.vtt"
     "demo/desk-setup-switcher.mp4"
+    "beta-og.png"
     "gallery/01-capture.png"
     "gallery/02-edit-display.png"
     "gallery/03-edit-sound.png"
     "gallery/04-review.png"
+    "gallery/beta-apply-review.png"
+    "gallery/beta-menu-bar.png"
+    "gallery/beta-profile-editor.png"
     "og.png"
     "screenshots/capture.png"
     "screenshots/edit.png"
@@ -122,7 +126,7 @@ image_property() {
     local image_path="$1"
     local property="$2"
     sips -g "$property" "$image_path" 2>/dev/null |
-        awk -F': ' -v property="$property" '$1 ~ property { print $2; exit }'
+        awk -F': ' -v property="$property" '$1 == "  " property { print $2; exit }'
 }
 
 verify_png_properties() {
@@ -156,6 +160,10 @@ verify_png_properties "$PUBLIC_DIR/gallery/01-capture.png" "gallery/01-capture.p
 verify_png_properties "$PUBLIC_DIR/gallery/02-edit-display.png" "gallery/02-edit-display.png" 1270 760 no
 verify_png_properties "$PUBLIC_DIR/gallery/03-edit-sound.png" "gallery/03-edit-sound.png" 1270 760 no
 verify_png_properties "$PUBLIC_DIR/gallery/04-review.png" "gallery/04-review.png" 1270 760 no
+verify_png_properties "$PUBLIC_DIR/gallery/beta-apply-review.png" "gallery/beta-apply-review.png" 1240 880 no
+verify_png_properties "$PUBLIC_DIR/gallery/beta-menu-bar.png" "gallery/beta-menu-bar.png" 736 1100 no
+verify_png_properties "$PUBLIC_DIR/gallery/beta-profile-editor.png" "gallery/beta-profile-editor.png" 1560 1120 no
+verify_png_properties "$PUBLIC_DIR/beta-og.png" "beta-og.png" 1280 640 no
 verify_png_properties "$PUBLIC_DIR/og.png" "og.png" 1280 640 no
 
 SOURCE_FIXTURE_ROOT="$ROOT_DIR/docs/evidence/public-release-assets/$SOURCE_FIXTURE_SLUG"
@@ -181,6 +189,10 @@ metadata_stripped_pngs=(
     "$PUBLIC_DIR/gallery/02-edit-display.png"
     "$PUBLIC_DIR/gallery/03-edit-sound.png"
     "$PUBLIC_DIR/gallery/04-review.png"
+    "$PUBLIC_DIR/gallery/beta-apply-review.png"
+    "$PUBLIC_DIR/gallery/beta-menu-bar.png"
+    "$PUBLIC_DIR/gallery/beta-profile-editor.png"
+    "$PUBLIC_DIR/beta-og.png"
     "$PUBLIC_DIR/og.png"
     "$SOURCE_FIXTURE_ROOT/capture/01-empty-en-light.png"
     "$SOURCE_FIXTURE_ROOT/edit/13-display-en-light.png"
@@ -221,8 +233,10 @@ then
     fail "normalized source and public PNGs must contain only critical chunks and no trailing data"
 fi
 
-og_size="$(stat -f '%z' "$PUBLIC_DIR/og.png")"
-[[ "$og_size" -le 1048576 ]] || fail "og.png must remain at or below 1 MiB"
+for og_image in og.png beta-og.png; do
+    og_size="$(stat -f '%z' "$PUBLIC_DIR/$og_image")"
+    [[ "$og_size" -le 1048576 ]] || fail "$og_image must remain at or below 1 MiB"
+done
 
 # Keep this deliberately high-confidence. Pixel content is reviewed against the
 # synthetic fixtures in docs/RELEASE-ASSET-PROVENANCE.md; this scan covers
@@ -245,9 +259,8 @@ done
 # Reject previously published scope language that represented Network as a
 # profile feature, plus the obsolete six-setting count. Network can still be
 # named when copy explicitly says that it is dormant or unsupported. Current
-# copy must describe seven Sound/Keyboard kinds while the exact-source gallery
-# and demo remain explicitly bounded as pre-Keyboard, pre-Display-retirement
-# historical media.
+# copy must describe seven Sound/Keyboard kinds. The original gallery and
+# demo remain checksummed as historical evidence.
 public_copy_files=(
     "$ROOT_DIR/README.md"
     "$ROOT_DIR/site/README.md"
@@ -294,8 +307,8 @@ require_current_copy() {
 
 require_current_copy "README.md" "One profile, seven setting types"
 require_current_copy "site/app/landing-page.tsx" "Seven settings · no Display, Network, or automatic switching"
-require_current_copy "site/app/landing-page.tsx" "These exact-source synthetic screens predate the Keyboard step and Display retirement."
-require_current_copy "site/app/landing-page.tsx" "디스플레이가 현재 범위에서 제외되기 전 정확한 소스에서 만든 합성 화면입니다."
+require_current_copy "site/app/landing-page.tsx" "Example profiles · v0.1.0 candidate"
+require_current_copy "site/app/landing-page.tsx" "예시 프로필 · v0.1.0 후보"
 require_current_copy "site/app/landing-page.tsx" "Keyboard brightness is legacy profile data only and is never captured or applied."
 require_current_copy "site/app/landing-page.tsx" "Capture does not request Location, microphone, or Input Monitoring access."
 require_current_copy "docs/LAUNCH-COPY.md" "seven Sound and Keyboard setting kinds"

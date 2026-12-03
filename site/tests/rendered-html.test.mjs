@@ -163,7 +163,7 @@ test("renders the complete public-beta landing page without setting cookies", as
   } else {
     assert.doesNotMatch(html, /<meta name="robots" content="noindex/i);
   }
-  assert.match(html, /Bring your desk back, deliberately\./);
+  assert.match(html, /Save the settings you use at each desk\./);
   assert.match(html, /Capture/);
   assert.match(html, /Edit/);
   assert.match(html, /Review &amp; Apply/);
@@ -208,32 +208,19 @@ test("renders the complete public-beta landing page without setting cookies", as
   assert.match(html, /Apply explicitly/);
   assert.match(html, /hosting provider still processes requests and may retain aggregate operational metrics/);
   assert.doesNotMatch(html, /VoiceOver/i);
-  assert.match(html, /\/screenshots\/capture\.png/);
   for (const galleryImage of [
-    "/gallery/01-capture.png",
-    "/gallery/02-edit-display.png",
-    "/gallery/03-edit-sound.png",
-    "/gallery/04-review.png",
+    "/gallery/beta-menu-bar.png",
+    "/gallery/beta-profile-editor.png",
+    "/gallery/beta-apply-review.png",
   ]) {
     assert.match(html, new RegExp(galleryImage.replaceAll("/", "\\/")));
   }
-  assert.doesNotMatch(html, /\/screenshots\/(?:edit|review)\.png/);
-  assert.match(html, /\/og\.png/);
-  assert.match(html, /Four screens\. One deliberate flow\./);
-  assert.match(html, /Synthetic data · No Apply performed · No automatic switching/);
-  assert.match(html, /These exact-source synthetic screens predate the Keyboard step/);
-  assert.match(html, /Transcript summary/);
-  assert.match(html, /only a separate explicit Apply can begin a system change/);
-  const videoTag = html.match(/<video\b[^>]*>/i)?.[0];
-  assert.ok(videoTag, "the gallery must render its product walkthrough video");
-  assert.match(videoTag, /\bcontrols=""/i);
-  assert.match(videoTag, /\bpreload="metadata"/i);
-  assert.match(videoTag, /\bplaysinline=""/i);
-  assert.match(videoTag, /\bposter="\/gallery\/04-review\.png"/i);
-  assert.doesNotMatch(videoTag, /\b(?:autoplay|loop)(?:=|\s|>)/i);
-  assert.match(html, /<source[^>]+src="\/demo\/desk-setup-switcher\.mp4"[^>]+type="video\/mp4"/i);
-  assert.match(html, /<track[^>]+kind="captions"[^>]+src="\/demo\/captions\.en\.vtt"[^>]+srclang="en"/i);
-  assert.match(html, /<track[^>]+kind="captions"[^>]+src="\/demo\/captions\.ko\.vtt"[^>]+srclang="ko"/i);
+  assert.doesNotMatch(html, /\/screenshots\/|\/gallery\/0[1-4]-|<video\b/i);
+  assert.match(html, /\/beta-og\.png/);
+  assert.match(html, /Edit your profile and review what changes/);
+  assert.match(html, /Example profiles · v0\.1\.0 candidate/);
+  assert.match(html, /href="https:\/\/github\.com\/sponsors\/GGULBAE"/);
+  assert.match(html, /Desk Setup Switcher is free/);
   assert.doesNotMatch(html, /Exact Ethernet\/Wi-Fi|ColorSync ICC profile|display, audio, and network profiles/i);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
 });
@@ -344,22 +331,15 @@ test("keeps the site account-free, local-content-only, and free of starter capab
     /\bfetch\s*\(|XMLHttpRequest|sendBeacon|document\.cookie|localStorage|sessionStorage|gtag\s*\(|mixpanel|segment\.io/i,
   );
   assert.doesNotMatch(browserSource, /<script[^>]+src=["']https?:\/\//i);
-  assert.match(landing, /책상 설정을 바꾸기 전에, 먼저 확인하세요/);
-  assert.match(landing, /사운드·키보드의 일곱 가지 설정 종류/);
+  assert.match(landing, /책상마다 쓰는 Mac 설정을 프로필로/);
+  assert.match(landing, /일곱 가지 설정 종류/);
   assert.match(landing, /디스플레이·네트워크·자동 전환 없음/);
   assert.match(landing, /키 반복 속도와 반복 지연 시간/);
   assert.match(landing, /입력 모니터링 권한을 요청하지 않습니다/);
   assert.match(landing, /키보드 밝기는 이전 프로필 호환 데이터로만 보존/);
-  assert.match(landing, /디스플레이가 현재 범위에서 제외되기 전 정확한 소스에서 만든 합성 화면/);
-  assert.match(landing, /자동 전환 없음/);
-  assert.match(landing, /네 화면으로 보는 명확한 흐름/);
-  assert.match(landing, /합성 데이터 · Apply 실행 없음 · 자동 전환 없음/);
-  assert.match(landing, /영상 내용 요약/);
-  assert.match(landing, /aria-describedby="demo-description"/);
-  assert.match(landing, /kind="captions"/);
-  assert.match(landing, /srcLang="en"/);
-  assert.match(landing, /srcLang="ko"/);
-  assert.doesNotMatch(landing, /\bautoPlay\b|\bloop\b/);
+  assert.match(landing, /프로필을 편집하고 바뀔 항목 확인하기/);
+  assert.match(landing, /예시 프로필 · v0\.1\.0 후보/);
+  assert.match(landing, /Desk Setup Switcher는 무료입니다/);
   assert.match(landing, /homeLabel: "Desk Setup Switcher 홈"/);
   assert.match(landing, /aria-label=\{text\.homeLabel\}/);
   assert.match(landing, /className="skip-link" href="#main-content"/);
@@ -435,6 +415,10 @@ test("retains the sanitized media inventory and bilingual caption files", async 
     "public/gallery/02-edit-display.png",
     "public/gallery/03-edit-sound.png",
     "public/gallery/04-review.png",
+    "public/gallery/beta-apply-review.png",
+    "public/gallery/beta-menu-bar.png",
+    "public/gallery/beta-profile-editor.png",
+    "public/beta-og.png",
     "public/og.png",
     "public/demo/desk-setup-switcher.mp4",
     "public/demo/captions.en.vtt",
