@@ -1,8 +1,8 @@
 # User guides / 사용자 가이드
 
-Desk Setup Switcher is preparing its first public beta. There is no supported download yet. Local and CI-generated DMGs are development evidence and are not end-user releases.
+Easy Setup is preparing its first public beta. There is no supported download yet. Local and CI-generated DMGs are development evidence and are not end-user releases.
 
-Desk Setup Switcher는 첫 public beta를 준비 중입니다. 아직 지원되는 다운로드는 없습니다. 로컬 및 CI에서 만든 DMG는 개발 검증 자료이며 일반 사용자용 릴리스가 아닙니다.
+Easy Setup은 첫 public beta를 준비 중입니다. 아직 지원되는 다운로드는 없습니다. 로컬 및 CI에서 만든 DMG는 개발 검증 자료이며 일반 사용자용 릴리스가 아닙니다.
 
 ## Choose a language / 언어 선택
 

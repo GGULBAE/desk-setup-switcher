@@ -72,7 +72,7 @@ module DeskSetupExternalBetaTemplates
     predecessor = prefix == "predecessor"
     label = prefix ? "#{prefix}-" : ""
     {
-      "destinationPath" => "/Applications/Desk Setup Switcher.app",
+      "destinationPath" => predecessor ? "/Applications/Desk Setup Switcher.app" : "/Applications/Easy Setup.app",
       "method" => "finder-drag-from-mounted-dmg",
       "copiedFromMountedDMG" => false,
       "dmgEjectedBeforeLaunch" => false,

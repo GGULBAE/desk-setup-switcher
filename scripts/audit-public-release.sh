@@ -676,6 +676,10 @@ if ! ruby -ropen3 -ripaddr -rset -rdigest -e '
     ["a002e5046957710e9e066d9deda17eb6bd1b70f6", "Tests/DeskSetupSwitcherTests/UIAuditSafetyTests.swift", "device-identifier"],
     ["a45b31f1fe6f3b4744b50b8ee5324411cba44688", "Tests/DeskSetupSwitcherTests/UIAuditSafetyTests.swift", "device-identifier"],
     ["d38d386f48d7618a81aafbe09acc44547f7ce458", "Tests/DeskSetupSwitcherTests/UIAuditSafetyTests.swift", "device-identifier"],
+    # Easy Setup moves the same synthetic cases to their new module paths.
+    ["37032fff7bad7373e04b19d553d9f3a86002bf42", "Sources/EasySetup/UIAuditFixtures.swift", "ip-host"],
+    ["2376aa0cb21c29d2a883395b77d3102b353fc4e9", "Tests/EasySetupTests/UIAuditSafetyTests.swift", "device-identifier"],
+    ["f91885575d300d757216189964c295d0eb6bae90", "Tests/EasySetupTests/ApplicationModelApplyTests.swift", "coordinates"],
     # Runtime-context fixtures: reviewed synthetic host, region, and network-name sets.
     ["744af5fcef5933ba3c038e076d867957b218d2e3", "Tests/DeskSetupSystemTests/ConditionContextProviderTests.swift", "ip-host"],
     ["744af5fcef5933ba3c038e076d867957b218d2e3", "Tests/DeskSetupSystemTests/ConditionContextProviderTests.swift", "coordinates"],
@@ -731,6 +735,10 @@ if ! ruby -ropen3 -ripaddr -rset -rdigest -e '
     ["18f58fac2be03b94d9eb2565e11999af840160da", "scripts/test-audit-public-release.sh", "device-identifier"],
     ["18f58fac2be03b94d9eb2565e11999af840160da", "scripts/test-audit-public-release.sh", "ip-host"],
     ["18f58fac2be03b94d9eb2565e11999af840160da", "scripts/test-audit-public-release.sh", "ssid"],
+    ["55b9ed383a7b4c0acfe52bafa1a4af58322eace7", "scripts/test-audit-public-release.sh", "coordinates"],
+    ["55b9ed383a7b4c0acfe52bafa1a4af58322eace7", "scripts/test-audit-public-release.sh", "device-identifier"],
+    ["55b9ed383a7b4c0acfe52bafa1a4af58322eace7", "scripts/test-audit-public-release.sh", "ip-host"],
+    ["55b9ed383a7b4c0acfe52bafa1a4af58322eace7", "scripts/test-audit-public-release.sh", "ssid"],
     ["1bae8d145a53fb52f9c2d14c009d7728528d4cfe", "Tests/DeskSetupSwitcherTests/UIAuditSafetyTests.swift", "device-identifier"],
     ["255dd4787ca54655ede8d58810b918d33f020c2d", "Tests/DeskSetupCoreTests/ProfileApplicabilityNormalizerTests.swift", "ip-host"],
     ["2b1511f018f6e75e0a578848558c43bcca5444c6", "Tests/DeskSetupSystemTests/VisibleSettingEndToEndInvariantTests.swift", "ip-host"],

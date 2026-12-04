@@ -1,5 +1,11 @@
 # Roadmap
 
+## Easy Setup branding — 2026-12-04
+
+Use Easy Setup in the app, its build products, and the bilingual README and
+landing page. The update keeps the existing bundle identifier, settings
+domain, and local profile directory so it can open data from earlier builds.
+
 ## Parallel public-history audit with unchanged approvals — 2026-11-15
 
 Run complete app verification and the full public-history audit concurrently inside the existing macOS app job. Preserve both required job names, all original checks, permissions/triggers/timeouts, PR exact-head full-history auditing, and the artifact upload gate. Pin and recheck both source commits before allowing success; keep the PR audit checkout isolated under `.build`. Add real-process source, failure, interruption, and approval regressions, and compare exact-source full CI with the preceding 38m44s run. See the [implementation and verification record](CI-PUBLIC-HISTORY-PARALLELISM-2026-11-15.md).

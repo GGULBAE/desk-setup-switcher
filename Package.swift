@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-  name: "DeskSetupSwitcher",
+  name: "EasySetup",
   defaultLocalization: "en",
   platforms: [
     .macOS(.v14)
@@ -12,7 +12,7 @@ let package = Package(
     .library(name: "DeskSetupCore", targets: ["DeskSetupCore"]),
     .library(name: "DeskSetupPresentation", targets: ["DeskSetupPresentation"]),
     .library(name: "DeskSetupSystem", targets: ["DeskSetupSystem"]),
-    .executable(name: "DeskSetupSwitcher", targets: ["DeskSetupSwitcher"]),
+    .executable(name: "EasySetup", targets: ["EasySetup"]),
   ],
   targets: [
     .target(
@@ -43,9 +43,9 @@ let package = Package(
       ]
     ),
     .executableTarget(
-      name: "DeskSetupSwitcher",
+      name: "EasySetup",
       dependencies: ["DeskSetupCore", "DeskSetupPresentation", "DeskSetupSystem"],
-      path: "Sources/DeskSetupSwitcher",
+      path: "Sources/EasySetup",
       resources: [.process("Resources")],
       linkerSettings: [
         .linkedFramework("AppKit"),
@@ -68,9 +68,9 @@ let package = Package(
       path: "Tests/DeskSetupSystemTests"
     ),
     .testTarget(
-      name: "DeskSetupSwitcherTests",
-      dependencies: ["DeskSetupCore", "DeskSetupSystem", "DeskSetupSwitcher"],
-      path: "Tests/DeskSetupSwitcherTests"
+      name: "EasySetupTests",
+      dependencies: ["DeskSetupCore", "DeskSetupSystem", "EasySetup"],
+      path: "Tests/EasySetupTests"
     ),
   ]
 )

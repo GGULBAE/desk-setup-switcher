@@ -13,7 +13,7 @@ const content = {
     languageName: "English",
     switchLabel: "Language",
     skipLabel: "Skip to content",
-    homeLabel: "Desk Setup Switcher home",
+    homeLabel: "Easy Setup home",
     nav: [
       ["How it works", "flow"],
       ["Gallery", "gallery"],
@@ -21,8 +21,8 @@ const content = {
       ["Privacy", "privacy"],
       ["FAQ", "faq"],
     ],
-    title: "Mac settings for every desk.",
-    summary: "Save your sound and keyboard settings in profiles. From the menu bar, see what will change and apply the settings you choose.",
+    title: "Easy Setup",
+    summary: "Save your everyday Mac settings as profiles and choose them from the menu bar whenever you need them.",
     trustNote: "Profiles stay on your Mac. No account or cloud sync.",
     github: "View source on GitHub",
     heroAlt: "Example menu bar showing the profile matching the current Mac and other saved profiles",
@@ -106,12 +106,12 @@ const content = {
       "This project code sets no cookies and contains no project analytics or client-side tracking. Its hosting provider still processes requests and may retain aggregate operational metrics.",
     installSteps: [
       "Download the unsigned DMG and checksum from the canonical GitHub Release.",
-      "Verify SHA-256, open the DMG, and drag Desk Setup Switcher to Applications.",
+      "Verify SHA-256, open the DMG, and drag Easy Setup to Applications.",
       "After the first blocked launch, use Privacy & Security → Open Anyway once. Never disable Gatekeeper.",
     ],
     faqTitle: "Frequently asked questions",
     faqs: [
-      ["Is the app free?", "Yes. Desk Setup Switcher is free. You can support development through GitHub Sponsors."],
+      ["Is the app free?", "Yes. Easy Setup is free. You can support development through GitHub Sponsors."],
       ["Can profiles switch automatically?", "You start each apply from the menu bar and confirm the changes in the preview."],
       ["Which settings can a profile save?", "Output device, output volume, output mute, input device, input volume, key repeat speed, and repeat delay. Display, keyboard brightness, pointer, scrolling, function-key, and Network settings are not current features."],
       ["Why is keyboard brightness missing?", "Keyboard brightness is preserved only as dormant legacy profile data. The app never captures, edits, or applies it."],
@@ -134,7 +134,7 @@ const content = {
     languageName: "한국어",
     switchLabel: "언어",
     skipLabel: "본문으로 건너뛰기",
-    homeLabel: "Desk Setup Switcher 홈",
+    homeLabel: "Easy Setup 홈",
     nav: [
       ["사용 방법", "flow"],
       ["화면 보기", "gallery"],
@@ -142,8 +142,8 @@ const content = {
       ["개인정보", "privacy"],
       ["자주 묻는 질문", "faq"],
     ],
-    title: "책상마다 쓰는 Mac 설정",
-    summary: "사운드와 키보드 설정을 프로필에 저장하세요. 메뉴 막대에서 바뀔 항목을 확인하고 원하는 것만 적용할 수 있어요.",
+    title: "Easy Setup",
+    summary: "자주 쓰는 Mac 설정을 프로필로 저장하고, 필요할 때 메뉴 막대에서 골라 쓰세요.",
     trustNote: "프로필은 Mac에 저장돼요. 계정이나 클라우드 동기화가 필요 없어요.",
     github: "GitHub에서 소스 보기",
     heroAlt: "현재 Mac과 일치하는 프로필과 다른 저장 프로필을 보여 주는 예시 메뉴 막대",
@@ -232,7 +232,7 @@ const content = {
     ],
     faqTitle: "자주 묻는 질문",
     faqs: [
-      ["앱은 무료인가요?", "네. Desk Setup Switcher는 무료입니다. GitHub Sponsors에서 자율적으로 개발을 후원할 수 있습니다."],
+      ["앱은 무료인가요?", "네. Easy Setup은 무료입니다. GitHub Sponsors에서 자율적으로 개발을 후원할 수 있습니다."],
       ["프로필은 어떻게 전환하나요?", "메뉴 막대에서 프로필을 열고 미리보기에서 변경 내용을 확인한 뒤 직접 적용해요."],
       ["프로필에 어떤 설정을 저장하나요?", "출력 기기, 출력 음량, 출력 소리 끔, 입력 기기, 입력 음량, 키 반복 속도, 반복 지연 시간입니다. 디스플레이·키보드 밝기·포인터·스크롤·기능 키·네트워크 설정은 현재 기능이 아닙니다."],
       ["키보드 밝기가 보이지 않는 이유는 무엇인가요?", "키보드 밝기는 이전 프로필 호환 데이터로만 비활성 보존합니다. 앱은 이를 캡처·편집·적용하지 않습니다."],
@@ -272,7 +272,7 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
       <header className="site-header">
         <a className="brand" href="#top" aria-label={text.homeLabel}>
           <Image src={publicAssetPath("/brand-mark.svg")} alt="" width={30} height={30} unoptimized />
-          <span>Desk Setup Switcher</span>
+          <span>Easy Setup</span>
         </a>
         <nav className="primary-nav" aria-label={language === "en" ? "Primary" : "주요 메뉴"}>
           {text.nav.map(([label, target]) => (
@@ -486,7 +486,7 @@ export function LandingPage({ releaseURL }: { releaseURL: string | null }) {
       <footer className="site-footer section-wrap">
         <div className="brand footer-brand">
           <Image src={publicAssetPath("/brand-mark.svg")} alt="" width={26} height={26} unoptimized />
-          <span>Desk Setup Switcher</span>
+          <span>Easy Setup</span>
         </div>
         <div>
           <a href={repositoryURL}>{text.source}</a>

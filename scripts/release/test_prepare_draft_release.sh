@@ -370,7 +370,7 @@ release_version=0.1.0
 tag="v$release_version"
 notes_relative="docs/releases/$tag.md"
 notes_path="$target_root/$notes_relative"
-title="Desk Setup Switcher $tag public beta"
+title="Easy Setup $tag public beta"
 dmg_name="Desk-Setup-Switcher-$release_version.dmg"
 asset_names=(
     "$dmg_name"

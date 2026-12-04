@@ -13,8 +13,8 @@ const canonicalURL = new URL(`${siteBasePath}/`, metadataBase).toString();
 const publicAssetURL = (path: string) =>
   new URL(`${siteBasePath}${path}`, metadataBase).toString();
 const isPrivatePreview = process.env.NEXT_PUBLIC_SITE_AUDIENCE === "private";
-const socialTitle = "Desk Setup Switcher — Sound and keyboard profiles for macOS";
-const socialDescription = "Save the settings you use at each desk, then review and apply them from your Mac menu bar.";
+const socialTitle = "Easy Setup — Mac Settings Profiles";
+const socialDescription = "Save sound and keyboard settings as profiles. Review changes and apply only what you choose from the Mac menu bar.";
 
 export const metadata: Metadata = {
   metadataBase,
@@ -22,12 +22,12 @@ export const metadata: Metadata = {
     canonical: canonicalURL,
   },
   title: {
-    default: "Desk Setup Switcher — Capture, review, and apply your desk settings",
-    template: "%s · Desk Setup Switcher",
+    default: socialTitle,
+    template: "%s · Easy Setup",
   },
   description:
     "A local-only open-source macOS menu-bar app for saving, reviewing, and explicitly applying sound and keyboard profiles.",
-  applicationName: "Desk Setup Switcher",
+  applicationName: "Easy Setup",
   keywords: [
     "macOS",
     "menu bar app",
@@ -59,13 +59,13 @@ export const metadata: Metadata = {
     alternateLocale: "ko_KR",
     title: socialTitle,
     description: socialDescription,
-    siteName: "Desk Setup Switcher",
+    siteName: "Easy Setup",
     images: [
       {
         url: publicAssetURL("/beta-og.png"),
         width: 1280,
         height: 640,
-        alt: "Desk Setup Switcher menu bar with example profiles for sound and keyboard settings.",
+        alt: "Easy Setup menu bar with example profiles for sound and keyboard settings.",
       },
     ],
   },

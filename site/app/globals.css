@@ -233,6 +233,7 @@ ol {
   color: var(--ink-soft);
   font-size: clamp(1.05rem, 1.5vw, 1.25rem);
   line-height: 1.65;
+  text-wrap: balance;
 }
 
 .site-shell[lang="ko"] :is(h1, h2, h3, p, li, figcaption, summary) {

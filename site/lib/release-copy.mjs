@@ -9,7 +9,7 @@ const copy = {
       "There is no supported public download today. The beta will be available on GitHub Releases after SHA-256 verification and clean installs by external testers.",
     publishedInstallTitle: "Download the unsigned public beta.",
     publishedInstallBody:
-      "Desk Setup Switcher v0.1.0 is available only from the canonical GitHub Release. It is not Developer ID signed or notarized: verify the published SHA-256, then make the documented one-time Open Anyway decision without disabling Gatekeeper.",
+      "Easy Setup v0.1.0 is available only from the canonical GitHub Release. It is not Developer ID signed or notarized: verify the published SHA-256, then make the documented one-time Open Anyway decision without disabling Gatekeeper.",
     holdingSupportNote:
       "We’re preparing v0.1.0 for Apple Silicon Macs. Before release, we’ll use the release candidate to test installing, updating, and restoring existing profiles on macOS 14 Sonoma. Intel Mac support is unverified.",
     publishedSupportNote:
@@ -29,7 +29,7 @@ const copy = {
       "현재 지원되는 공개 다운로드는 없습니다. 다운로드 파일의 SHA-256과 외부 테스터의 새 설치를 검증한 뒤 GitHub Releases에 베타를 올릴 예정이에요.",
     publishedInstallTitle: "미서명 공개 베타를 다운로드하세요.",
     publishedInstallBody:
-      "Desk Setup Switcher v0.1.0은 공식 GitHub 릴리스에서만 제공합니다. Developer ID 미서명·미공증 릴리스이므로 공개 SHA-256을 확인한 뒤 Gatekeeper를 끄지 않고 문서화된 그래도 열기 절차를 한 번 수행하세요.",
+      "Easy Setup v0.1.0은 공식 GitHub 릴리스에서만 제공합니다. Developer ID 미서명·미공증 릴리스이므로 공개 SHA-256을 확인한 뒤 Gatekeeper를 끄지 않고 문서화된 그래도 열기 절차를 한 번 수행하세요.",
     holdingSupportNote:
       "v0.1.0은 Apple Silicon Mac용으로 준비하고 있어요. macOS 14 Sonoma에서 출시 후보로 설치, 업데이트, 기존 프로필 복구를 검증한 뒤 공개할 예정이에요. Intel Mac은 아직 검증되지 않았어요.",
     publishedSupportNote:

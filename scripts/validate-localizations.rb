@@ -6,7 +6,7 @@ require "open3"
 require "pathname"
 
 ROOT = File.expand_path("..", __dir__)
-RESOURCE_ROOT = File.join(ROOT, "Sources", "DeskSetupSwitcher", "Resources")
+RESOURCE_ROOT = File.join(ROOT, "Sources", "EasySetup", "Resources")
 TABLES = %w[InfoPlist.strings Localizable.strings].freeze
 LOCALES = %w[en ko].freeze
 ENTRY_PATTERN = /^\s*"((?:\\.|[^"\\])*)"\s*=/.freeze
@@ -87,7 +87,7 @@ end
 
 catalog_path = File.join(RESOURCE_ROOT, "en.lproj", "Localizable.strings")
 catalog = load_dictionary(catalog_path)
-swift_source = Dir[File.join(ROOT, "Sources", "DeskSetupSwitcher", "**", "*.swift")]
+swift_source = Dir[File.join(ROOT, "Sources", "EasySetup", "**", "*.swift")]
   .reject { |path| File.basename(path) == "resource_bundle_accessor.swift" }
   .sort
   .map { |path| File.read(path) }

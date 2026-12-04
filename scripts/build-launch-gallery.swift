@@ -182,7 +182,7 @@ func render(_ card: LaunchCard) -> Data? {
       hints: nil
     )
     NSAttributedString(
-      string: "Desk Setup Switcher",
+      string: "Easy Setup",
       attributes: [
         .font: NSFont.systemFont(ofSize: 22, weight: .semibold),
         .foregroundColor: white,

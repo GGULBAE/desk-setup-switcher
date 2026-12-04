@@ -132,7 +132,7 @@ class ExternalBetaPolicyTestSuite
         "effectiveEntitlements" => { "state" => "absent", "keys" => [] },
         "bundleManifest" => {
           "schemaVersion" => "desk-setup-switcher.app-bundle/v1",
-          "rootName" => "Desk Setup Switcher.app",
+          "rootName" => version == PREDECESSOR_VERSION ? "Desk Setup Switcher.app" : "Easy Setup.app",
           "entryCount" => 1,
           "canonicalSha256" => bundle_manifest_sha256
         }
@@ -254,7 +254,7 @@ class ExternalBetaPolicyTestSuite
 
   def installation(index, predecessor: false)
     {
-      "destinationPath" => "/Applications/Desk Setup Switcher.app",
+      "destinationPath" => predecessor ? "/Applications/Desk Setup Switcher.app" : "/Applications/Easy Setup.app",
       "method" => "finder-drag-from-mounted-dmg",
       "copiedFromMountedDMG" => true,
       "dmgEjectedBeforeLaunch" => true,

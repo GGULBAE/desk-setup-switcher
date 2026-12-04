@@ -8,7 +8,7 @@ require "open3"
 require "pathname"
 
 ROOT = File.expand_path("..", __dir__)
-PROJECT_NAME = "DeskSetupSwitcher"
+PROJECT_NAME = "EasySetup"
 PROJECT_DIR = File.join(ROOT, "#{PROJECT_NAME}.xcodeproj")
 CHECK_MODE = ARGV.delete("--check")
 abort "Usage: #{File.basename($PROGRAM_NAME)} [--check]" unless ARGV.empty?
@@ -116,7 +116,7 @@ LOCALIZED_RESOURCES.each do |resource|
     path = File.join(
       ROOT,
       "Sources",
-      "DeskSetupSwitcher",
+      "EasySetup",
       "Resources",
       "#{localization}.lproj",
       resource
@@ -267,7 +267,7 @@ LOCALIZED_RESOURCES.each do |resource|
   project << "\t\t\t\t#{localized_resource_group_ids.fetch(resource)},\n"
 end
 project << "\t\t\t);\n"
-project << "\t\t\tpath = Sources/DeskSetupSwitcher/Resources;\n"
+project << "\t\t\tpath = Sources/EasySetup/Resources;\n"
 project << "\t\t\tsourceTree = \"<group>\";\n"
 project << "\t\t};\n"
 project << "\t\t#{ids.fetch(:config_group)} = {\n"

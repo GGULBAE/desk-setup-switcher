@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping build Desk Setup Switcher. The project is a pre-release 0.1.0 implementation candidate and prioritizes safety, privacy, testability, and honest capability reporting.
+Thanks for helping build Easy Setup. The project is a pre-release 0.1.0 implementation candidate and prioritizes safety, privacy, testability, and honest capability reporting.
 
 ## Before starting
 

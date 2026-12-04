@@ -389,7 +389,7 @@ def release_record(state_dir, remote_dir, names, scenario, tag, repository, rele
   current_state = state(state_dir)
   public_state = current_state == "published"
   now = Time.iso8601(ENV.fetch("MOCK_NOW"))
-  title = scenario == "title-mismatch" ? "Wrong title" : "Desk Setup Switcher #{tag} public beta"
+  title = scenario == "title-mismatch" ? "Wrong title" : "Easy Setup #{tag} public beta"
   notes = scenario == "notes-mismatch" ? "Wrong notes\n" : File.binread(ENV.fetch("MOCK_NOTES_PATH"))
   created_at = scenario == "approval-before-draft" ? (now + 600).iso8601 : (now - 3_600).iso8601
   updated_at = if scenario == "release-updated-after-approval" && !public_state

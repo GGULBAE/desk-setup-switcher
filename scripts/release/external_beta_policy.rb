@@ -608,7 +608,13 @@ module DeskSetupExternalBetaPolicy
   def installation_identity_from_manifest(manifest, label)
     release = manifest.fetch("release")
     application = manifest.fetch("application")
+    bundle_name = application.fetch("bundleManifest").fetch("rootName")
+    unless ["Easy Setup.app", "Desk Setup Switcher.app"].include?(bundle_name)
+      fail_policy!("#{label} application bundle name differs")
+    end
+
     {
+      "destinationPath" => "/Applications/#{bundle_name}",
       "bundleIdentifier" => exact_string(
         application.fetch("bundleIdentifier"),
         "#{label} bundle identifier"
@@ -642,7 +648,7 @@ module DeskSetupExternalBetaPolicy
     )
     fail_policy!("#{label} destination path differs") unless
       exact_string(installation["destinationPath"], "#{label} destination path") ==
-      "/Applications/Desk Setup Switcher.app"
+      expected_identity.fetch("destinationPath")
     fail_policy!("#{label} method differs") unless
       exact_string(installation["method"], "#{label} method") ==
       "finder-drag-from-mounted-dmg"
@@ -655,6 +661,7 @@ module DeskSetupExternalBetaPolicy
     )
 
     observed_identity = {
+      "destinationPath" => installation["destinationPath"],
       "bundleIdentifier" => exact_string(
         installation["bundleIdentifier"],
         "#{label} bundle identifier"

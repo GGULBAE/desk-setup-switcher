@@ -136,6 +136,10 @@ brand mark, the candidate menu bar screenshot, and the current scope in a CSS
 layout rendered by Chrome. The manifest records the SHA-256 digests. The
 earlier gallery, walkthrough, captions, and social card remain archived.
 
+On 2026-12-04, the menu bar screenshot was rerendered from the same candidate
+fixture with the updated English display name. The share card was rerendered
+with the same screenshot, Easy Setup wordmark, and Mac settings profile copy.
+
 The website header, footer, browser tab, and share card use
 `brand-mark.svg`. Its two switch positions represent choosing between desk
 profiles. The mark uses the site's cobalt, periwinkle, and white palette.

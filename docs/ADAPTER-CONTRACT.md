@@ -48,7 +48,7 @@ There is deliberately no `verify` method on the adapter protocol. On the success
 | [`DeskSetupCore`](../Sources/DeskSetupCore) | Profile/condition models, adapter protocol and typed results, capability/readiness rules, registry, deterministic ordering, transaction and rollback coordination | SwiftUI/AppKit or concrete macOS framework mutations |
 | [`DeskSetupSystem`](../Sources/DeskSetupSystem) | Concrete Core Graphics, Core Audio, CoreWLAN, Network, SystemConfiguration, preferences, condition, Keychain, and other macOS adapters behind injected APIs | Product UI, profile-store policy, or direct orchestration decisions |
 | [`DeskSetupPresentation`](../Sources/DeskSetupPresentation) | Pure preview/result/read-back classification and presentation state | System framework calls or mutations |
-| [`DeskSetupSwitcher`](../Sources/DeskSetupSwitcher) | SwiftUI/AppKit surfaces, explicit review/apply coordination, stale-plan refresh, protected-change countdown, post-apply verification, persistence, and sanitized user messaging | Direct display/audio/network/input framework mutations |
+| [`DeskSetupSwitcher`](../Sources/EasySetup) | SwiftUI/AppKit surfaces, explicit review/apply coordination, stale-plan refresh, protected-change countdown, post-apply verification, persistence, and sanitized user messaging | Direct display/audio/network/input framework mutations |
 
 The core owns the protocol so both real adapters and deterministic mocks conform to the same typed contract. The app injects a registry and talks to the core engine; it does not reach around the engine to perform a setting write.
 
@@ -146,7 +146,7 @@ The engine combines valid plans deterministically: network operations are last, 
 
 Preparation is read-only. The app presents the planned changes and explicitly states that nothing has changed. Only the user's Apply action may start execution; readiness, Capture, opening the editor, or satisfying conditions cannot do so automatically.
 
-Immediately before execution, [`ApplicationModel`](../Sources/DeskSetupSwitcher/ApplicationModel.swift) loads the current profile and calls `ApplyEngine.prepare` again. [`ApplyPreparation.isExecutionEquivalent`](../Sources/DeskSetupCore/Engine/ApplyEngine.swift) compares execution-relevant capability, readiness, rejection, validation, operation, preview, execution payload, rollback payload, and omission data while ignoring fresh timestamps and generated presentation IDs.
+Immediately before execution, [`ApplicationModel`](../Sources/EasySetup/ApplicationModel.swift) loads the current profile and calls `ApplyEngine.prepare` again. [`ApplyPreparation.isExecutionEquivalent`](../Sources/DeskSetupCore/Engine/ApplyEngine.swift) compares execution-relevant capability, readiness, rejection, validation, operation, preview, execution payload, rollback payload, and omission data while ignoring fresh timestamps and generated presentation IDs.
 
 If either the profile or host-derived plan changed, execution makes zero adapter `apply` calls and returns to a visibly refreshed review. The user must review and apply again. This prevents a preview from becoming standing authorization for a later state.
 

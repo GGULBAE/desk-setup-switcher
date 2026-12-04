@@ -1,5 +1,12 @@
 # Support matrix
 
+## Easy Setup branding — 2026-12-04
+
+The renamed app uses the existing bundle identifier, application support
+directory, and profile format. Supported settings and verification requirements
+are unchanged. No new hardware or Sonoma lifecycle evidence is inferred from
+the naming change.
+
 ## Public-history CI concurrency — 2026-11-15
 
 The combined CI gate runs the same full app and public-history commands concurrently, with separate process groups/logs/temporary directories and pinned source roots. Original PR-head auditing and both required job names are preserved. Both commands and pre/post source checks must succeed before the existing package upload. The original 4,862 release assertions, 387 Swift tests, and 42 audit fixtures are retained; CI gate regressions add 59 assertions plus one parent suite-exit assertion. This is tooling evidence and does not change hardware or runtime support. See the [verification record](CI-PUBLIC-HISTORY-PARALLELISM-2026-11-15.md).

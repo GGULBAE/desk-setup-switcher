@@ -5,6 +5,22 @@ import XCTest
 @testable import DeskSetupCore
 
 final class ProfileStoreTests: XCTestCase {
+  func testDefaultDirectoryPreservesExistingProfileLocation() {
+    let applicationSupport = FileManager.default.urls(
+      for: .applicationSupportDirectory, in: .userDomainMask
+    )[0]
+    let store = ProfileStore()
+
+    XCTAssertEqual(
+      store.locations.primaryURL,
+      applicationSupport.appendingPathComponent("Desk Setup Switcher/profiles.json")
+    )
+    XCTAssertEqual(
+      store.locations.backupURL,
+      applicationSupport.appendingPathComponent("Desk Setup Switcher/profiles.backup.json")
+    )
+  }
+
   func testCustomFileNameAcceptsOneNonReservedLeaf() async throws {
     let directory = try makeTemporaryDirectory()
     let store = ProfileStore(directoryURL: directory, fileName: "workstation-profiles.json")

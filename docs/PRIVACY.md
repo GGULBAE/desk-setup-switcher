@@ -2,7 +2,7 @@
 
 Last updated: 2026-09-17
 
-Desk Setup Switcher is designed to operate entirely on the Mac where it is installed.
+Easy Setup is designed to operate entirely on the Mac where it is installed.
 
 ## Data collection
 

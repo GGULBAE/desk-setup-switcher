@@ -1,17 +1,15 @@
 <p align="center">
-  <img src="site/public/app-icon.svg" width="96" height="96" alt="Desk Setup Switcher app icon">
+  <img src="site/public/brand-mark.svg" width="96" height="96" alt="Easy Setup">
 </p>
 
-<h1 align="center">Desk Setup Switcher</h1>
+<h1 align="center">Easy Setup</h1>
 
 <p align="center">
-  Save sound and keyboard settings for each desk.<br>
-  Review what will change, then apply from your Mac menu bar.
+  Save your everyday Mac settings as profiles and choose them from the menu bar whenever you need them.
 </p>
 
 <p align="center">
-  책상마다 쓰는 Mac 설정을 프로필로 저장하세요.<br>
-  메뉴 막대에서 바뀔 항목을 확인하고 적용할 수 있습니다.
+  자주 쓰는 Mac 설정을 프로필로 저장하고, 필요할 때 메뉴 막대에서 골라 쓰세요.
 </p>
 
 <p align="center">
@@ -61,8 +59,8 @@ Profiles and backups stay on the Mac. Capture is read-only, and Apply requires e
 Contributors need full Xcode and a Swift 6.1-or-later toolchain.
 
 ```sh
-git clone https://github.com/GGULBAE/desk-setup-switcher.git
-cd desk-setup-switcher
+git clone https://github.com/GGULBAE/desk-setup-switcher.git easy-setup
+cd easy-setup
 make verify
 ```
 
@@ -81,4 +79,4 @@ Release-tooling verification runs all 15 original policy/mock suites plus CI gat
 
 ## Open source
 
-Desk Setup Switcher is available under the [MIT License](LICENSE). Contributions are welcome—start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+Easy Setup is available under the [MIT License](LICENSE). Contributions are welcome—start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).

@@ -1,5 +1,16 @@
 # Completion criteria and evidence ledger
 
+## Easy Setup branding — 2026-12-04
+
+Verify the renamed native app and unsigned DMG, compatible local profile
+locations, bilingual README and the rendered GitHub Pages artifact. Public
+deployment and device lifecycle evidence are tracked separately.
+
+The default profile-store regression checks the original primary and backup
+locations. Local DMG inspection confirmed `Easy Setup.app`, the existing
+bundle identifier, and arm64 and x86_64 slices. The Pages export and Chromium
+checks verified both languages at 1440px and 390px.
+
 ## Public-history audit overlap and approval preservation — 2026-11-15
 
 Completion requires all original checks and the two-job approval contract to remain intact, exact PR-head auditing from a separate full-history checkout, both verification results to gate upload, and source-anchor checks before/after execution. Real-process tests cover overlap, app/audit/both failures, source mismatch/drift, shallow or missing Git roots, and interrupted nested process groups. Existing 4,862 release assertions remain, with 60 new CI-gate/parent assertions for 4,922 total. Full local app/audit verification, README/link checks, final diffs, and exact-source full CI must pass before reporting completion or timing improvements. See the [record](CI-PUBLIC-HISTORY-PARALLELISM-2026-11-15.md).

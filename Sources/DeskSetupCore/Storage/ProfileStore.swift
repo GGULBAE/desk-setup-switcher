@@ -740,6 +740,7 @@ public actor ProfileStore {
   private var hasLoaded = false
 
   public static var defaultDirectoryURL: URL {
+    // Keep reading the same profiles and backups after the app is renamed.
     FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
       .appendingPathComponent("Desk Setup Switcher", isDirectory: true)
   }

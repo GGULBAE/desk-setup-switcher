@@ -1,6 +1,6 @@
 # Governance and maintainership
 
-Desk Setup Switcher is a small maintainer-led project. Governance favors a narrow, auditable product over feature volume.
+Easy Setup is a small maintainer-led project. Governance favors a narrow, auditable product over feature volume.
 
 ## Current roles
 

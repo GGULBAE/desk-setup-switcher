@@ -2,11 +2,11 @@
 
 ## Status
 
-Desk Setup Switcher is preparing an unreleased `0.1.0`/build-2 open-source public beta. The repository remains at `0.0.9`/build 1 until the predecessor and upgrade gates are complete. Automated non-live verification and one opt-in read-only Apple Silicon run are documented, but they do not establish live setting mutation, hardware rollback, macOS 14 runtime support, physical Intel support, or a complete permission/accessibility matrix. There is no supported public download yet; the active initial distribution path is a free Developer ID-unsigned, not-notarized GitHub Release after the exact candidate passes its lifecycle and publication gates. Current evidence and limitations are tracked in [COMPLETION-CRITERIA.md](COMPLETION-CRITERIA.md) and [SUPPORT-MATRIX.md](SUPPORT-MATRIX.md).
+Easy Setup is preparing an unreleased `0.1.0`/build-2 open-source public beta. The repository remains at `0.0.9`/build 1 until the predecessor and upgrade gates are complete. Automated non-live verification and one opt-in read-only Apple Silicon run are documented, but they do not establish live setting mutation, hardware rollback, macOS 14 runtime support, physical Intel support, or a complete permission/accessibility matrix. There is no supported public download yet; the active initial distribution path is a free Developer ID-unsigned, not-notarized GitHub Release after the exact candidate passes its lifecycle and publication gates. Current evidence and limitations are tracked in [COMPLETION-CRITERIA.md](COMPLETION-CRITERIA.md) and [SUPPORT-MATRIX.md](SUPPORT-MATRIX.md).
 
 ## Product promise
 
-Desk Setup Switcher is a free, open-source, local-first macOS menu-bar app that lets a person capture the current desk-related settings as a profile and deliberately apply a saved profile later. It never changes profiles automatically.
+Easy Setup is a free, open-source, local-first macOS menu-bar app that lets a person capture the current desk-related settings as a profile and deliberately apply a saved profile later. It never changes profiles automatically.
 
 The visible surface is limited to seven settings across Sound and Keyboard: output device/volume/mute, input device/volume, key repeat speed, and repeat delay. Display settings, keyboard brightness, pointer speed, natural scrolling, standard-function-key behavior, other historical settings, and imported conditions remain format-compatible dormant data, never automatic triggers or hidden profile changes.
 

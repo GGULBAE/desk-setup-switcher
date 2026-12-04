@@ -3,7 +3,7 @@
 set -euo pipefail
 source "$(dirname "$0")/lib/common.sh"
 
-dmg_name="Desk-Setup-Switcher-$VERSION-unsigned.dmg"
+dmg_name="Easy-Setup-$VERSION-unsigned.dmg"
 dmg_path="${1:-$ARTIFACTS_DIR/$dmg_name}"
 checksum_path="$dmg_path.sha256"
 

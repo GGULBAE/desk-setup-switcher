@@ -10,7 +10,7 @@ cd "$ROOT_DIR"
 # parallel and execute the native XCTest contract in isolation. The XCTest
 # records an explicit skip on GitHub-hosted CI, whose runner crashes inside
 # NSPopover.show before any assertion; contributor-hosted verification runs it.
-NATIVE_POPOVER_TEST='DeskSetupSwitcherTests.NativePopoverRegressionTests/testNativePopoverPreservesAttachedWrapperFrame'
+NATIVE_POPOVER_TEST='EasySetupTests.NativePopoverRegressionTests/testNativePopoverPreservesAttachedWrapperFrame'
 
 swift test \
   --parallel \

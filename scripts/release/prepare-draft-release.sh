@@ -234,7 +234,7 @@ cmp -s "$notes_path" "$notes_snapshot" || {
     release_die "Curated release notes changed while they were snapshotted."
 }
 
-release_title="Desk Setup Switcher $RELEASE_TAG public beta"
+release_title="Easy Setup $RELEASE_TAG public beta"
 
 require_remote_tag_commit() {
     local tag_ref

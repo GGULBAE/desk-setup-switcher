@@ -6,7 +6,7 @@ import { sites } from "./build/sites-vite-plugin";
 const { d1, r2 } = hostingConfig;
 
 if (d1 !== null || r2 !== null) {
-  throw new Error("Desk Setup Switcher site must not bind D1 or R2");
+  throw new Error("Easy Setup site must not bind D1 or R2");
 }
 
 // macOS Seatbelt blocks FSEvents, so Codex previews need polling for HMR.
