@@ -993,7 +993,7 @@ ruby -rdigest -rjson -ropen3 -rrbconfig -rtmpdir -e '
       "8f9d7ffeddecdb570ad667f18bc170e3bfffc468103d86d58281c574dfea762b"
   abort "external beta pure template source differs from the reviewed implementation" unless
     Digest::SHA256.hexdigest(template_source) ==
-      "d315937d2c0e4dc3b8be902a9661211508ce1ffaf096b36a5cd5448f3f71aa4d"
+      "716962cddf0aea177c34b9d4a2ea48ad37f9aa6fe62e9797bfb53aa29a26fdbc"
   abort "external beta pure template source lacks rejected placeholders" unless
     template_source.include?(%q{<REJECTED_TEMPLATE:REPLACE_REQUIRED:})
   pure_source_forbidden = /(?:`|%x|\b(?:File|IO|Dir|Process|ENV|Socket|TCPSocket|UDPSocket|UNIXSocket|Net::HTTP|Open3|Kernel|URI|Thread|Fiber|Ractor|Time|Date|Random|SecureRandom|JSON|YAML|Psych|Marshal)\b|\b(?:system|exec|spawn|fork|open|read|write|puts|print|printf|warn|abort|exit|at_exit|require|load|autoload)\b)/

@@ -149,7 +149,7 @@ test("renders the complete public-beta landing page without setting cookies", as
   assert.match(response.headers.get("permissions-policy") ?? "", /geolocation=\(\)/);
 
   const html = await response.text();
-  assert.match(html, /<title>Easy Setup — Mac Settings Profiles<\/title>/i);
+  assert.match(html, /<title>Easy Switch — Mac Settings Profiles<\/title>/i);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"\/>/i)?.[1];
   const openGraphURL = html.match(/<meta property="og:url" content="([^"]+)"\/>/i)?.[1];
   const expectedOrigin = expectedSiteAudience === "private"
@@ -163,7 +163,7 @@ test("renders the complete public-beta landing page without setting cookies", as
   } else {
     assert.doesNotMatch(html, /<meta name="robots" content="noindex/i);
   }
-  assert.match(html, /Save your everyday Mac settings as profiles and choose them from the menu bar whenever you need them\./);
+  assert.match(html, /Switch your Mac settings whenever you need to\. Save your settings as profiles and apply them from the menu bar\./);
   assert.match(html, /Save current settings/);
   assert.match(html, /Edit the profile/);
   assert.match(html, /Review and apply/);
@@ -221,7 +221,7 @@ test("renders the complete public-beta landing page without setting cookies", as
   assert.match(html, /<ol class="flow-grid" role="list">/);
   assert.match(html, /Example profiles · v0\.1\.0 candidate/);
   assert.match(html, /href="https:\/\/github\.com\/sponsors\/GGULBAE"/);
-  assert.match(html, /Easy Setup is free/);
+  assert.match(html, /Easy Switch is free/);
   assert.doesNotMatch(html, /Exact Ethernet\/Wi-Fi|ColorSync ICC profile|display, audio, and network profiles/i);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
 });
@@ -332,7 +332,7 @@ test("keeps the site account-free, local-content-only, and free of starter capab
     /\bfetch\s*\(|XMLHttpRequest|sendBeacon|document\.cookie|localStorage|sessionStorage|gtag\s*\(|mixpanel|segment\.io/i,
   );
   assert.doesNotMatch(browserSource, /<script[^>]+src=["']https?:\/\//i);
-  assert.match(landing, /summary: "자주 쓰는 Mac 설정을 프로필로 저장하고, 필요할 때 메뉴 막대에서 골라 쓰세요."/);
+  assert.match(landing, /summary: "필요할 때 Mac 설정을 쉽게 바꾸세요. 자주 쓰는 설정을 프로필로 저장하고 메뉴 막대에서 골라 적용할 수 있어요."/);
   assert.match(landing, /저장할 수 있는 설정은 일곱 가지/);
   assert.match(landing, /디스플레이와 네트워크는 지원 범위 밖.*프로필은 직접 적용해요/);
   assert.match(landing, /키 반복 속도와 반복 지연 시간/);
@@ -340,8 +340,8 @@ test("keeps the site account-free, local-content-only, and free of starter capab
   assert.match(landing, /키보드 밝기는 이전 프로필 호환 데이터로만 보존/);
   assert.match(landing, /앱 화면 미리보기/);
   assert.match(landing, /예시 프로필 · v0\.1\.0 후보/);
-  assert.match(landing, /Easy Setup은 무료입니다/);
-  assert.match(landing, /homeLabel: "Easy Setup 홈"/);
+  assert.match(landing, /Easy Switch는 무료입니다/);
+  assert.match(landing, /homeLabel: "Easy Switch 홈"/);
   assert.match(landing, /aria-label=\{text\.homeLabel\}/);
   assert.match(landing, /className="skip-link" href="#main-content"/);
   assert.match(landing, /className="language-switch" role="group"/);
@@ -451,8 +451,8 @@ test("site origin approval fails closed and narrowly allows explicit local build
     "https://[::1]",
     "https://[::]",
     "https://[::ffff:7f00:1]",
-    "https://easy-setup.invalid",
-    "https://easy-setup.invalid.",
+    "https://easy-switch.invalid",
+    "https://easy-switch.invalid.",
     "https://example",
     "https://foo.example",
     "https://desksetup.test",
@@ -563,7 +563,7 @@ test("site origin approval fails closed and narrowly allows explicit local build
       '{"schemaVersion":"desk-setup-switcher.site-origin/v1","state":"holding","state":"approved","siteURL":"https://desksetup.app"}\n',
       `${JSON.stringify({ ...approved, extra: true })}\n`,
       `${JSON.stringify({ ...approved, siteURL: "https://desksetup.app/" })}\n`,
-      `${JSON.stringify({ ...approved, siteURL: "https://easy-setup.invalid" })}\n`,
+      `${JSON.stringify({ ...approved, siteURL: "https://easy-switch.invalid" })}\n`,
       `${JSON.stringify({ ...approved, state: "holding" })}\n`,
     ];
     for (const source of malformedRecords) {

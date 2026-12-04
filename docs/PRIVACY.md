@@ -2,7 +2,7 @@
 
 Last updated: 2026-09-17
 
-Easy Setup is designed to operate entirely on the Mac where it is installed.
+Easy Switch is designed to operate entirely on the Mac where it is installed.
 
 ## Data collection
 

@@ -13,7 +13,7 @@ const canonicalURL = new URL(`${siteBasePath}/`, metadataBase).toString();
 const publicAssetURL = (path: string) =>
   new URL(`${siteBasePath}${path}`, metadataBase).toString();
 const isPrivatePreview = process.env.NEXT_PUBLIC_SITE_AUDIENCE === "private";
-const socialTitle = "Easy Setup — Mac Settings Profiles";
+const socialTitle = "Easy Switch — Mac Settings Profiles";
 const socialDescription = "Save sound and keyboard settings as profiles. Review changes and apply only what you choose from the Mac menu bar.";
 
 export const metadata: Metadata = {
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   title: {
     default: socialTitle,
-    template: "%s · Easy Setup",
+    template: "%s · Easy Switch",
   },
   description:
     "A local-only open-source macOS menu-bar app for saving, reviewing, and explicitly applying sound and keyboard profiles.",
-  applicationName: "Easy Setup",
+  applicationName: "Easy Switch",
   keywords: [
     "macOS",
     "menu bar app",
@@ -59,13 +59,13 @@ export const metadata: Metadata = {
     alternateLocale: "ko_KR",
     title: socialTitle,
     description: socialDescription,
-    siteName: "Easy Setup",
+    siteName: "Easy Switch",
     images: [
       {
         url: publicAssetURL("/beta-og.png"),
         width: 1280,
         height: 640,
-        alt: "Easy Setup menu bar with example profiles for sound and keyboard settings.",
+        alt: "Easy Switch menu bar with example profiles for sound and keyboard settings.",
       },
     ],
   },

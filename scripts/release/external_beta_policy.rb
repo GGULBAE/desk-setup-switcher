@@ -609,7 +609,7 @@ module DeskSetupExternalBetaPolicy
     release = manifest.fetch("release")
     application = manifest.fetch("application")
     bundle_name = application.fetch("bundleManifest").fetch("rootName")
-    unless ["Easy Setup.app", "Desk Setup Switcher.app"].include?(bundle_name)
+    unless ["Easy Switch.app", "Desk Setup Switcher.app"].include?(bundle_name)
       fail_policy!("#{label} application bundle name differs")
     end
 

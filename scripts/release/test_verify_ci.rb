@@ -218,6 +218,6 @@ check.call(head && steps.index(head) < steps.index(parallel), "PR checkout prece
 check.call(head.fetch("with") == { "ref" => "${{ github.event.pull_request.head.sha }}", "path" => ".build/public-history-audit", "fetch-depth" => 0, "persist-credentials" => false }, "PR exact-head checkout and credential boundary retained")
 check.call(head.fetch("if") == "github.event_name == 'pull_request'", "PR-specific checkout condition retained")
 check.call(parallel.fetch("env").fetch("PUBLIC_HISTORY_AUDIT_COMMIT") == "${{ github.event.pull_request.head.sha || github.sha }}", "audit commit comes from event head")
-check.call(upload.fetch("with") == { "name" => "easy-setup-unsigned", "path" => "artifacts/*.dmg\nartifacts/*.sha256\n", "if-no-files-found" => "error", "retention-days" => 14 }, "artifact inventory and retention retained")
+check.call(upload.fetch("with") == { "name" => "easy-switch-unsigned", "path" => "artifacts/*.dmg\nartifacts/*.sha256\n", "if-no-files-found" => "error", "retention-days" => 14 }, "artifact inventory and retention retained")
 
 puts "CI verification gate regressions passed: #{assertions} assertions."

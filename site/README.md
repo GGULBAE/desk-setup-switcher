@@ -1,6 +1,6 @@
-# Easy Setup site
+# Easy Switch site
 
-This directory contains the account-free, bilingual, single-page public site for Easy Setup. It has no account, database, object storage, project-set cookies, project analytics, telemetry, advertising, or remotely loaded third-party runtime content.
+This directory contains the account-free, bilingual, single-page public site for Easy Switch. It has no account, database, object storage, project-set cookies, project analytics, telemetry, advertising, or remotely loaded third-party runtime content.
 
 The maintainer approved the informational **holding** page for public GitHub
 Pages hosting at <https://ggulbae.github.io/desk-setup-switcher/>. That approval

@@ -1,0 +1,2 @@
+"NSLocationUsageDescription" = "Easy Switch는 캡처 중 macOS가 현재 Wi-Fi 네트워크 이름을 공개하는 데 필요한 경우에만 위치 접근 권한을 사용합니다. 앱은 사용자의 좌표를 요청하거나 저장하지 않습니다.";
+"NSLocationWhenInUseUsageDescription" = "Easy Switch는 캡처 중 macOS가 현재 Wi-Fi 네트워크 이름을 공개하는 데 필요한 경우에만 위치 접근 권한을 사용합니다. 앱은 사용자의 좌표를 요청하거나 저장하지 않습니다.";

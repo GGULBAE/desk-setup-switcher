@@ -135,7 +135,7 @@ jobs:
         run: |
           set -euo pipefail
           version="${RELEASE_TAG#v}"
-          dmg="artifacts/Easy-Setup-$version-unsigned.dmg"
+          dmg="artifacts/Easy-Switch-$version-unsigned.dmg"
           checksum="$dmg.sha256"
           if [[ ! -f "$dmg" || -L "$dmg" || ! -f "$checksum" || -L "$checksum" ]]; then
             echo "::error::The exact unsigned DMG and checksum are required." >&2
@@ -151,7 +151,7 @@ jobs:
             cd artifacts
             shasum -a 256 -c "$(basename "$checksum")"
           )
-          if codesign --display --verbose=4 ".build/xcode-package/Build/Products/Release/Easy Setup.app" 2>&1 | grep -q '^Authority='; then
+          if codesign --display --verbose=4 ".build/xcode-package/Build/Products/Release/Easy Switch.app" 2>&1 | grep -q '^Authority='; then
             echo "::error::The free release path must not contain a Developer ID identity." >&2
             exit 1
           fi
@@ -166,8 +166,8 @@ jobs:
         with:
           name: unsigned-release-${{ inputs.tag }}-${{ github.run_id }}-attempt-${{ github.run_attempt }}
           path: |
-            artifacts/Easy-Setup-*-unsigned.dmg
-            artifacts/Easy-Setup-*-unsigned.dmg.sha256
+            artifacts/Easy-Switch-*-unsigned.dmg
+            artifacts/Easy-Switch-*-unsigned.dmg.sha256
           if-no-files-found: error
           overwrite: false
           retention-days: 30
@@ -179,7 +179,7 @@ jobs:
         run: |
           set -euo pipefail
           version="${RELEASE_TAG#v}"
-          dmg="artifacts/Easy-Setup-$version-unsigned.dmg"
+          dmg="artifacts/Easy-Switch-$version-unsigned.dmg"
           checksum="$dmg.sha256"
           notes="docs/releases/$version.md"
           if gh release view "$RELEASE_TAG" --json id >/dev/null 2>&1; then
@@ -190,7 +190,7 @@ jobs:
             --verify-tag \
             --draft \
             --prerelease \
-            --title "Easy Setup $RELEASE_TAG public beta" \
+            --title "Easy Switch $RELEASE_TAG public beta" \
             --notes-file "$notes" \
             "$dmg" \
             "$checksum"
@@ -199,8 +199,8 @@ jobs:
           RELEASE_JSON="$release_json" ruby -rjson -e '
             release = JSON.parse(ENV.fetch("RELEASE_JSON"))
             expected = [
-              "Easy-Setup-#{ENV.fetch("RELEASE_TAG").delete_prefix("v")}-unsigned.dmg",
-              "Easy-Setup-#{ENV.fetch("RELEASE_TAG").delete_prefix("v")}-unsigned.dmg.sha256"
+              "Easy-Switch-#{ENV.fetch("RELEASE_TAG").delete_prefix("v")}-unsigned.dmg",
+              "Easy-Switch-#{ENV.fetch("RELEASE_TAG").delete_prefix("v")}-unsigned.dmg.sha256"
             ].sort
             actual = release.fetch("assets").map { |asset| asset.fetch("name") }.sort
             abort "draft state differs" unless release.fetch("isDraft") == true

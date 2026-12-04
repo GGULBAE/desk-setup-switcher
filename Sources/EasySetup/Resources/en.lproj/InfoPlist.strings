@@ -1,2 +1,0 @@
-"NSLocationUsageDescription" = "Easy Setup uses Location access only when macOS requires it to reveal the current Wi-Fi network name during Capture. The app does not request or store your coordinates.";
-"NSLocationWhenInUseUsageDescription" = "Easy Setup uses Location access only when macOS requires it to reveal the current Wi-Fi network name during Capture. The app does not request or store your coordinates.";

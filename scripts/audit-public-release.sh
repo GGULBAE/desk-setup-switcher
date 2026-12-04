@@ -680,6 +680,14 @@ if ! ruby -ropen3 -ripaddr -rset -rdigest -e '
     ["37032fff7bad7373e04b19d553d9f3a86002bf42", "Sources/EasySetup/UIAuditFixtures.swift", "ip-host"],
     ["2376aa0cb21c29d2a883395b77d3102b353fc4e9", "Tests/EasySetupTests/UIAuditSafetyTests.swift", "device-identifier"],
     ["f91885575d300d757216189964c295d0eb6bae90", "Tests/EasySetupTests/ApplicationModelApplyTests.swift", "coordinates"],
+    # Easy Switch retains the reviewed synthetic fixtures at their new paths.
+    ["71d8075f4c7f87907d1b5e8b80300106118f75b1", "Sources/EasySwitch/UIAuditFixtures.swift", "ip-host"],
+    ["bcd91f16ecd84007ada3a9df6c5ff8e617439c3d", "Tests/EasySwitchTests/UIAuditSafetyTests.swift", "device-identifier"],
+    ["fe787b4cf3247eb13b1546a64a7cac2d887d619e", "Tests/EasySwitchTests/ApplicationModelApplyTests.swift", "coordinates"],
+    ["c0ab925e935caf7f0899b042a6eef0e7126f990b", "scripts/test-audit-public-release.sh", "coordinates"],
+    ["c0ab925e935caf7f0899b042a6eef0e7126f990b", "scripts/test-audit-public-release.sh", "device-identifier"],
+    ["c0ab925e935caf7f0899b042a6eef0e7126f990b", "scripts/test-audit-public-release.sh", "ip-host"],
+    ["c0ab925e935caf7f0899b042a6eef0e7126f990b", "scripts/test-audit-public-release.sh", "ssid"],
     # Runtime-context fixtures: reviewed synthetic host, region, and network-name sets.
     ["744af5fcef5933ba3c038e076d867957b218d2e3", "Tests/DeskSetupSystemTests/ConditionContextProviderTests.swift", "ip-host"],
     ["744af5fcef5933ba3c038e076d867957b218d2e3", "Tests/DeskSetupSystemTests/ConditionContextProviderTests.swift", "coordinates"],

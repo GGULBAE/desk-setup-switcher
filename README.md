@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="site/public/brand-mark.svg" width="96" height="96" alt="Easy Setup">
+  <img src="site/public/brand-mark.svg" width="96" height="96" alt="Easy Switch">
 </p>
 
-<h1 align="center">Easy Setup</h1>
+<h1 align="center">Easy Switch</h1>
 
 <p align="center">
-  Save your everyday Mac settings as profiles and choose them from the menu bar whenever you need them.
+  Switch your Mac settings whenever you need to. Save your settings as profiles and apply them from the menu bar.
 </p>
 
 <p align="center">
-  자주 쓰는 Mac 설정을 프로필로 저장하고, 필요할 때 메뉴 막대에서 골라 쓰세요.
+  필요할 때 Mac 설정을 쉽게 바꾸세요. 자주 쓰는 설정을 프로필로 저장하고 메뉴 막대에서 골라 적용할 수 있어요.
 </p>
 
 <p align="center">
@@ -59,8 +59,8 @@ Profiles and backups stay on the Mac. Capture is read-only, and Apply requires e
 Contributors need full Xcode and a Swift 6.1-or-later toolchain.
 
 ```sh
-git clone https://github.com/GGULBAE/desk-setup-switcher.git easy-setup
-cd easy-setup
+git clone https://github.com/GGULBAE/desk-setup-switcher.git easy-switch
+cd easy-switch
 make verify
 ```
 
@@ -79,4 +79,4 @@ Release-tooling verification runs all 15 original policy/mock suites plus CI gat
 
 ## Open source
 
-Easy Setup is available under the [MIT License](LICENSE). Contributions are welcome—start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+Easy Switch is available under the [MIT License](LICENSE). Contributions are welcome—start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).

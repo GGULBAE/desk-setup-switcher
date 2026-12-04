@@ -7,8 +7,8 @@ cd "$ROOT_DIR"
 ruby scripts/generate-xcode-project.rb --check
 
 xcodebuild \
-    -project EasySetup.xcodeproj \
-    -scheme EasySetup \
+    -project EasySwitch.xcodeproj \
+    -scheme EasySwitch \
     -configuration Release \
     -destination 'generic/platform=macOS' \
     -derivedDataPath "$BUILD_DIR/xcode-package" \
@@ -29,7 +29,7 @@ mkdir -p "$ARTIFACTS_DIR"
 staging_root="$(mktemp -d "$ARTIFACTS_DIR/.staging.XXXXXX")"
 dmg_root="$staging_root/dmg"
 app_bundle="$dmg_root/$APP_NAME.app"
-dmg_name="Easy-Setup-$VERSION-unsigned.dmg"
+dmg_name="Easy-Switch-$VERSION-unsigned.dmg"
 dmg_path="$ARTIFACTS_DIR/$dmg_name"
 checksum_path="$dmg_path.sha256"
 temporary_dmg_path="$staging_root/$dmg_name"

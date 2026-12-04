@@ -21,9 +21,9 @@ cp Config/Info.plist "$app_bundle/Contents/Info.plist"
 cp Assets/AppIcon.icns "$resources_directory/AppIcon.icns"
 for localization in en ko; do
     mkdir -p "$resources_directory/$localization.lproj"
-    cp "Sources/EasySetup/Resources/$localization.lproj/InfoPlist.strings" \
+    cp "Sources/EasySwitch/Resources/$localization.lproj/InfoPlist.strings" \
         "$resources_directory/$localization.lproj/InfoPlist.strings"
-    cp "Sources/EasySetup/Resources/$localization.lproj/Localizable.strings" \
+    cp "Sources/EasySwitch/Resources/$localization.lproj/Localizable.strings" \
         "$resources_directory/$localization.lproj/Localizable.strings"
 done
 printf '#!/usr/bin/env bash\nexit 0\n' >"$app_binary"

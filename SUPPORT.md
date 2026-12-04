@@ -1,6 +1,6 @@
 # Support
 
-Easy Setup is preparing its first public beta. There is currently no supported public download; local and ordinary CI-generated DMGs are development evidence, not releases. The approved public beta will be a free Developer ID-unsigned GitHub Release and will require a documented one-time **Open Anyway** decision.
+Easy Switch is preparing its first public beta. There is currently no supported public download; local and ordinary CI-generated DMGs are development evidence, not releases. The approved public beta will be a free Developer ID-unsigned GitHub Release and will require a documented one-time **Open Anyway** decision.
 
 ## Where to ask
 

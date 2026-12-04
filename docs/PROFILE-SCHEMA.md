@@ -2,7 +2,7 @@
 
 Last updated: 2026-09-17
 
-Easy Setup stores and exchanges one JSON `ProfileDocument`. The current format is `schemaVersion: 1`. It is intended for this app's import, export, backup, and recovery paths; it is **not** a stable third-party automation API, public SDK, or plug-in format.
+Easy Switch stores and exchanges one JSON `ProfileDocument`. The current format is `schemaVersion: 1`. It is intended for this app's import, export, backup, and recovery paths; it is **not** a stable third-party automation API, public SDK, or plug-in format.
 
 For the `0.1.x` line, schema 1 is the app's readable and writable interchange format. That promise does not make the Swift types or their synthesized `Codable` representation a general compatibility surface. Older apps may reject newer schemas, unknown fields are not preserved when a document is decoded and re-exported, and forward compatibility is not promised. Use an export from the target app version as the canonical shape instead of generating JSON from this document alone.
 
@@ -231,7 +231,7 @@ Profile JSON is untrusted input. [`ProfileImportExport.importDocument`](../Sourc
 
 Parser and generic I/O details are converted to typed errors that do not retain raw underlying messages. Validation reports safe field paths and reasons, not the document payload.
 
-Importing does not apply any system setting. The app decodes the selected file first, then presents a replacement confirmation. Only explicit confirmation calls `ProfileStore.replaceAll`; cancellation leaves the current store unchanged. See the [app import coordination](../Sources/EasySetup/ApplicationModel.swift).
+Importing does not apply any system setting. The app decodes the selected file first, then presents a replacement confirmation. Only explicit confirmation calls `ProfileStore.replaceAll`; cancellation leaves the current store unchanged. See the [app import coordination](../Sources/EasySwitch/ApplicationModel.swift).
 
 ## Export behavior and recovery boundary
 

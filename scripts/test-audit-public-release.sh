@@ -237,11 +237,11 @@ assert_identity_fails_without_value \
 # edit or a copied path must not inherit the approval for the original bytes.
 reviewed_app_repository="$(new_repository reviewed-app-fixtures)"
 reviewed_app_paths=(
-    Sources/EasySetup/UIAuditFixtures.swift
+    Sources/EasySwitch/UIAuditFixtures.swift
     Tests/DeskSetupCoreTests/ProfileApplicabilityNormalizerTests.swift
     Tests/DeskSetupCoreTests/ProfileValidationTests.swift
     Tests/DeskSetupPresentationTests/ProfileDraftValidationTests.swift
-    Tests/EasySetupTests/UIAuditSafetyTests.swift
+    Tests/EasySwitchTests/UIAuditSafetyTests.swift
     Tests/DeskSetupSystemTests/VisibleSettingEndToEndInvariantTests.swift
 )
 for reviewed_app_path in "${reviewed_app_paths[@]}"; do
@@ -251,7 +251,7 @@ done
 git -C "$reviewed_app_repository" add Sources Tests
 git -C "$reviewed_app_repository" commit -q -m "add reviewed app fixtures"
 assert_passes "$reviewed_app_repository" reviewed-app-fixtures
-reviewed_device_path=Tests/EasySetupTests/UIAuditSafetyTests.swift
+reviewed_device_path=Tests/EasySwitchTests/UIAuditSafetyTests.swift
 printf '\n// Unreviewed content revision.\n' >>"$reviewed_app_repository/$reviewed_device_path"
 assert_fails_without_value \
     "$reviewed_app_repository" reviewed-app-content-change device-identifier builtin

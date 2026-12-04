@@ -1,6 +1,6 @@
 # Support matrix
 
-## Easy Setup branding — 2026-12-04
+## Easy Switch branding — 2026-12-04
 
 The renamed app uses the existing bundle identifier, application support
 directory, and profile format. Supported settings and verification requirements

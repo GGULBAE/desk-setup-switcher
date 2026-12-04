@@ -1,8 +1,8 @@
-# Easy Setup user guide
+# Easy Switch user guide
 
 [한국어](USER-GUIDE.ko.md) · [Guide index](README.md)
 
-Easy Setup saves selected sound and keyboard settings as local profiles. Nothing is applied automatically. The normal flow is **Capture → Edit → Review & Apply**.
+Easy Switch saves selected sound and keyboard settings as local profiles. Nothing is applied automatically. The normal flow is **Capture → Edit → Review & Apply**.
 
 ## Before you install
 
@@ -24,10 +24,10 @@ Keyboard behavior, accessibility names and values, and non-color state cues are 
 
 1. Open the published GitHub Release and confirm that its notes identify it as the approved unsigned public beta, not an Actions artifact, third-party mirror, discontinued release, or affected release. A public beta may still carry GitHub's **Pre-release** badge.
 2. Download the DMG and its published checksum from that same release. Confirm the SHA-256 matches the release record.
-3. Open the DMG, drag **Easy Setup** to **Applications**, and eject the DMG.
+3. Open the DMG, drag **Easy Switch** to **Applications**, and eject the DMG.
 4. Open the app from **Applications** once. Because the free release is not Developer ID signed or notarized, macOS is expected to block the unidentified developer.
 5. Recheck the release URL and SHA-256. Then open **System Settings → Privacy & Security**, choose **Open Anyway**, and confirm. Do not disable Gatekeeper globally, run a quarantine-removal command, or continue when the checksum differs.
-6. Look for the Easy Setup icon in the menu bar. The app is menu-bar-only, so it does not normally show a Dock icon or a main window at launch.
+6. Look for the Easy Switch icon in the menu bar. The app is menu-bar-only, so it does not normally show a Dock icon or a main window at launch.
 
 **Launch at login is off by default.** Enable it only if wanted in **Settings → App Settings → App behavior**. The switch controls the requested setting. If macOS registration differs, the registration status and **Refresh Status** action appear directly below the switch; a failed registration also shows **Retry Registration**.
 
@@ -89,7 +89,7 @@ On a fatal failure, the transaction engine attempts supported completed steps in
 
 ## Permissions and privacy
 
-Easy Setup is local-only. It has no account, cloud sync, app-owned server, telemetry, analytics, ads, or automatic profile switching.
+Easy Switch is local-only. It has no account, cloud sync, app-owned server, telemetry, analytics, ads, or automatic profile switching.
 
 | Access | Why it may appear | If declined |
 | --- | --- | --- |
@@ -151,9 +151,9 @@ Use [SUPPORT.md](../../SUPPORT.md) for public support and bug-report routes. For
 
 ## Update
 
-The app is now called **Easy Setup**. When updating from an older build named
+The app is now called **Easy Switch**. When updating from an older build named
 **Desk Setup Switcher**, quit the older app and move its app bundle out of
-Applications before adding **Easy Setup.app**. Your profiles and app preferences
+Applications before adding **Easy Switch.app**. Your profiles and app preferences
 stay in their existing locations.
 
 The app does not check the network for updates. After a public release exists, obtain updates manually from the canonical GitHub Releases page. Never replace an existing app with an ordinary CI artifact or third-party mirror. Each new unsigned version may require the same one-time macOS trust decision. Export saved profiles first when a release note calls out profile migration or recovery risk.
@@ -162,11 +162,11 @@ The app does not check the network for updates. After a public release exists, o
 
 Removing the app does not automatically delete profiles or diagnostics.
 
-1. If enabled, turn off **Settings → App Settings → Launch Easy Setup at login**. If a mismatch warning remains, choose **Refresh Status** and confirm the app is disabled in macOS Login Items before continuing.
-2. From the menu-bar app, choose **Quit Easy Setup**.
-3. Move **Easy Setup.app** from **Applications** to the Trash.
+1. If enabled, turn off **Settings → App Settings → Launch Easy Switch at login**. If a mismatch warning remains, choose **Refresh Status** and confirm the app is disabled in macOS Login Items before continuing.
+2. From the menu-bar app, choose **Quit Easy Switch**.
+3. Move **Easy Switch.app** from **Applications** to the Trash.
 4. To delete profiles, backup/quarantine files, and diagnostics, open Finder's **Go → Go to Folder…** and remove `~/Library/Application Support/Desk Setup Switcher/`. Export anything you want to keep first.
 5. For a full preference reset, also remove `~/Library/Preferences/dev.ggulae.desk-setup-switcher.plist` while the app is not running.
-6. If Location access was granted, optionally disable Easy Setup in **System Settings → Privacy & Security → Location Services**.
+6. If Location access was granted, optionally disable Easy Switch in **System Settings → Privacy & Security → Location Services**.
 
 Profile JSON files exported to other locations are not tracked or removed by the app; delete those separately if wanted. Empty the Trash only after confirming no exported profile is needed. The current app does not ask for or store Wi-Fi passwords, so removing its files does not remove credentials managed by macOS.

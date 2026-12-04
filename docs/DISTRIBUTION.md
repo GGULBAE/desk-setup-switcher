@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-15
 
-Easy Setup uses a cost-free public-beta distribution path. The initial
+Easy Switch uses a cost-free public-beta distribution path. The initial
 release is published from GitHub Releases without the Mac App Store, paid Apple
 Developer Program membership, Developer ID signing, or Apple notarization.
 
@@ -65,8 +65,8 @@ signature with no identity authority.
 For version `VERSION`, packaging creates:
 
 ```text
-artifacts/Easy-Setup-VERSION-unsigned.dmg
-artifacts/Easy-Setup-VERSION-unsigned.dmg.sha256
+artifacts/Easy-Switch-VERSION-unsigned.dmg
+artifacts/Easy-Switch-VERSION-unsigned.dmg.sha256
 ```
 
 DMGs are not byte-for-byte reproducible. Every release attempt therefore uses

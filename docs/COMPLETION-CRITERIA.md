@@ -1,13 +1,13 @@
 # Completion criteria and evidence ledger
 
-## Easy Setup branding — 2026-12-04
+## Easy Switch branding — 2026-12-04
 
 Verify the renamed native app and unsigned DMG, compatible local profile
 locations, bilingual README and the rendered GitHub Pages artifact. Public
 deployment and device lifecycle evidence are tracked separately.
 
 The default profile-store regression checks the original primary and backup
-locations. Local DMG inspection confirmed `Easy Setup.app`, the existing
+locations. Local DMG inspection confirmed `Easy Switch.app`, the existing
 bundle identifier, and arm64 and x86_64 slices. The Pages export and Chromium
 checks verified both languages at 1440px and 390px.
 

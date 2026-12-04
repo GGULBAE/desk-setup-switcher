@@ -27,7 +27,7 @@ DOCUMENT_PATHS = [
 
 HOLDING_DOCUMENTS = {
   "README.md" => <<~TEXT,
-    # Easy Setup
+    # Easy Switch
 
     There is no supported public download yet. Development artifacts are not releases.
   TEXT
@@ -98,7 +98,7 @@ HOLDING_APPROVED_SITE_DOCUMENTS = HOLDING_DOCUMENTS.merge(
 
 PUBLISHED_DOCUMENTS = {
   "README.md" => <<~TEXT,
-    # Easy Setup
+    # Easy Switch
 
     v0.1.0 is the supported public beta. Download it from #{CANONICAL_RELEASE}.
   TEXT
@@ -405,7 +405,7 @@ expect_failure(
 
 negated_english_identity = PUBLISHED_DOCUMENTS.merge(
   "README.md" => <<~TEXT
-    # Easy Setup
+    # Easy Switch
     v0.1.0 is not the latest public beta and is not supported: #{CANONICAL_RELEASE}
   TEXT
 )

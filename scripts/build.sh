@@ -10,8 +10,8 @@ swift build --configuration release -Xswiftc -warnings-as-errors
 
 for configuration in Debug Release; do
   xcodebuild \
-    -project EasySetup.xcodeproj \
-    -scheme EasySetup \
+    -project EasySwitch.xcodeproj \
+    -scheme EasySwitch \
     -configuration "$configuration" \
     -destination 'generic/platform=macOS' \
     -derivedDataPath "$BUILD_DIR/xcode-build" \

@@ -141,8 +141,8 @@ release_install_exit_signal_traps
 mkdir -p "$(dirname "$signed_app")" "$dmg_root" "$output_directory" "$mount_point"
 
 xcodebuild \
-    -project EasySetup.xcodeproj \
-    -scheme EasySetup \
+    -project EasySwitch.xcodeproj \
+    -scheme EasySwitch \
     -configuration Release \
     -destination 'generic/platform=macOS' \
     -derivedDataPath "$derived_data" \

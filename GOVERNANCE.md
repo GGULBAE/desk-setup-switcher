@@ -1,6 +1,6 @@
 # Governance and maintainership
 
-Easy Setup is a small maintainer-led project. Governance favors a narrow, auditable product over feature volume.
+Easy Switch is a small maintainer-led project. Governance favors a narrow, auditable product over feature volume.
 
 ## Current roles
 

@@ -5,9 +5,9 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>en</string>
     <key>CFBundleDisplayName</key>
-    <string>Easy Setup</string>
+    <string>Easy Switch</string>
     <key>CFBundleExecutable</key>
-    <string>EasySetup</string>
+    <string>EasySwitch</string>
     <key>CFBundleIdentifier</key>
     <string>dev.ggulae.desk-setup-switcher</string>
     <key>CFBundleIconFile</key>
@@ -15,7 +15,7 @@
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>Easy Setup</string>
+    <string>Easy Switch</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -29,9 +29,9 @@
     <key>NSHumanReadableCopyright</key>
     <string>Copyright © 2026 GGULBAE. MIT License.</string>
     <key>NSLocationUsageDescription</key>
-    <string>Easy Setup uses Location access only when macOS requires it to reveal the current Wi-Fi network name during Capture. The app does not request or store your coordinates.</string>
+    <string>Easy Switch uses Location access only when macOS requires it to reveal the current Wi-Fi network name during Capture. The app does not request or store your coordinates.</string>
     <key>NSLocationWhenInUseUsageDescription</key>
-    <string>Easy Setup uses Location access only when macOS requires it to reveal the current Wi-Fi network name during Capture. The app does not request or store your coordinates.</string>
+    <string>Easy Switch uses Location access only when macOS requires it to reveal the current Wi-Fi network name during Capture. The app does not request or store your coordinates.</string>
     <key>NSPrincipalClass</key>
     <string>NSApplication</string>
 </dict>

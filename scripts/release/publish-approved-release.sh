@@ -826,7 +826,7 @@ read_release_state() {
       end
     ' "$release_response" "$assets_response" "$notes_snapshot" "$candidate_snapshot" \
         "$expected_state" "$observation_mode" "$RELEASE_ID" "$RELEASE_TAG" \
-        "Easy Setup $RELEASE_TAG public beta" "$GITHUB_REPOSITORY" "$EXPECTED_COMMIT" \
+        "Easy Switch $RELEASE_TAG public beta" "$GITHUB_REPOSITORY" "$EXPECTED_COMMIT" \
         "$release_state" "$release_fingerprint" "$asset_fingerprint" "$asset_ids" "$approval_record" \
         "${asset_names[@]}" >/dev/null 2>"$parse_error" || {
         release_die "The exact GitHub Release metadata or nine-asset set is invalid."

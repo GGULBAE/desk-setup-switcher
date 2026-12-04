@@ -1,8 +1,8 @@
 # Roadmap
 
-## Easy Setup branding — 2026-12-04
+## Easy Switch branding — 2026-12-04
 
-Use Easy Setup in the app, its build products, and the bilingual README and
+Use Easy Switch in the app, its build products, and the bilingual README and
 landing page. The update keeps the existing bundle identifier, settings
 domain, and local profile directory so it can open data from earlier builds.
 

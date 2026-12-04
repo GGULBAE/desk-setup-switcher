@@ -6,8 +6,8 @@ source "$(dirname "$0")/lib/common.sh"
 cd "$ROOT_DIR"
 ruby scripts/generate-xcode-project.rb --check
 xcodebuild \
-    -project EasySetup.xcodeproj \
-    -scheme EasySetup \
+    -project EasySwitch.xcodeproj \
+    -scheme EasySwitch \
     -configuration Debug \
     -destination 'generic/platform=macOS' \
     -derivedDataPath "$BUILD_DIR/xcode-analyze" \

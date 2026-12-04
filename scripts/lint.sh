@@ -37,19 +37,19 @@ swift package dump-package | ruby -rjson -e '
 ruby scripts/generate-xcode-project.rb --check
 plutil -lint Config/Info.plist
 plutil -lint Config/ReleaseEntitlements.plist
-for strings_file in Sources/EasySetup/Resources/{en,ko}.lproj/{InfoPlist,Localizable}.strings; do
+for strings_file in Sources/EasySwitch/Resources/{en,ko}.lproj/{InfoPlist,Localizable}.strings; do
     plutil -lint "$strings_file"
 done
 
 ruby scripts/validate-localizations.rb
 
 xcodebuild \
-    -project EasySetup.xcodeproj \
+    -project EasySwitch.xcodeproj \
     -list \
     -json | ruby -rjson -e '
       project = JSON.parse(STDIN.read).fetch("project")
-      abort "Generated Xcode target is missing" unless project.fetch("targets").include?("EasySetup")
-      abort "Shared Xcode scheme is missing" unless project.fetch("schemes").include?("EasySetup")
+      abort "Generated Xcode target is missing" unless project.fetch("targets").include?("EasySwitch")
+      abort "Shared Xcode scheme is missing" unless project.fetch("schemes").include?("EasySwitch")
     '
 
 forbidden_matches="$(grep -ERn --include='*.swift' '(^|[^[:alnum:]_])((Foundation\.)?Process[[:space:]]*(\(|\.init)|NSTask[[:space:]]*(\(|\.init)|URLSession([^[:alnum:]_]|$)|NSAppleScript([^[:alnum:]_]|$)|NW(Connection|Browser|Listener)([^[:alnum:]_]|$)|CFStreamCreatePairWithSocketToHost([^[:alnum:]_]|$))' Sources || true)"

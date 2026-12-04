@@ -533,7 +533,7 @@ struct DisplayAdapterTests {
   @Test("ColorSync enumeration records hash ICC bytes without persisting runtime URLs")
   func colorProfileEnumerationCreatesPortableTarget() throws {
     let directory = FileManager.default.temporaryDirectory.appendingPathComponent(
-      "EasySetup-ColorSync-\(UUID().uuidString)",
+      "EasySwitch-ColorSync-\(UUID().uuidString)",
       isDirectory: true
     )
     try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
